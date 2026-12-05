@@ -1,0 +1,3 @@
+# Runtime provenance
+
+The recorded FARA diagnostic reported Python 3.13.3, TensorFlow 2.21.0, Keras 3.15.1 and NumPy 2.5.3 on an NVIDIA GeForce RTX 5090. The four pins in requirements.txt come from that recorded environment; they are not a complete dependency lock and do not specify the CUDA driver, CUDA libraries, cuDNN, operating system, GIS stack or hardware. Some model/analysis components need additional packages. The example Dockerfile is a newly written candidate, not the original runtime image; it has not been built or validated, and it does not provide a GPU runtime. Confirm availability, transitive package versions, container provenance and compatibility before distribution or reproduction.

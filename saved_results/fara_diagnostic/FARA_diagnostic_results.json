@@ -1,0 +1,202 @@
+{
+  "versions": {
+    "python": "3.13.3",
+    "tensorflow": "2.21.0",
+    "keras": "3.15.1",
+    "numpy": "2.5.3"
+  },
+  "gpu": {
+    "physical_device": "/physical_device:GPU:0",
+    "device_details": {
+      "compute_capability": "(12, 0)",
+      "device_name": "NVIDIA GeForce RTX 5090"
+    }
+  },
+  "artifact_hashes": {
+    "builder": {
+      "path": "[LOCAL_PATH_REDACTED]",
+      "sha256": "2b9af563df9c3cad46eae5430ce9a4dde8401c785c1cd0ce54efa57a81c3b7f3",
+      "expected_sha256": "2b9af563df9c3cad46eae5430ce9a4dde8401c785c1cd0ce54efa57a81c3b7f3",
+      "verified": true
+    },
+    "fara_layer": {
+      "path": "[LOCAL_PATH_REDACTED]",
+      "sha256": "0a7a532be03181ad0e509a3707abf582a6635d5a0728da42cdbbbdbe65f7cbd5",
+      "expected_sha256": "0a7a532be03181ad0e509a3707abf582a6635d5a0728da42cdbbbdbe65f7cbd5",
+      "verified": true
+    },
+    "weights": {
+      "path": "[LOCAL_PATH_REDACTED]",
+      "sha256": "11db47b1ce1315ba1c3ccd2cd1f47ed2f0452f57c1b7ea5bb6ea065dde772e20",
+      "expected_sha256": "11db47b1ce1315ba1c3ccd2cd1f47ed2f0452f57c1b7ea5bb6ea065dde772e20",
+      "verified": true
+    },
+    "D": {
+      "path": "[LOCAL_PATH_REDACTED]",
+      "sha256": "e40e004bb6b169d6c01b674589db36c27c0fe9e3bfb049a48f7ec0be2eff2a87",
+      "expected_sha256": "e40e004bb6b169d6c01b674589db36c27c0fe9e3bfb049a48f7ec0be2eff2a87",
+      "verified": true
+    },
+    "F": {
+      "path": "[LOCAL_PATH_REDACTED]",
+      "sha256": "76e0925d47e0a5216e567082aa633fe4cef78ec8fc6097534bbee721f46e8425",
+      "expected_sha256": "76e0925d47e0a5216e567082aa633fe4cef78ec8fc6097534bbee721f46e8425",
+      "verified": true
+    },
+    "cache": {
+      "path": "[LOCAL_PATH_REDACTED]",
+      "sha256": "dcb48bff614c29032d5955d91b1a09dc4d87ec19cd18c515dbea4e145cd1e098",
+      "expected_sha256": "dcb48bff614c29032d5955d91b1a09dc4d87ec19cd18c515dbea4e145cd1e098",
+      "verified": true
+    }
+  },
+  "input": {
+    "origin_date": "2020-01-01",
+    "origin_cache_index_zero_based": 5844,
+    "forecast_test_index_zero_based": 0,
+    "first_frame_index": 5835,
+    "last_frame_index": 5844,
+    "maps_shape": [
+      1,
+      10,
+      110,
+      50,
+      50,
+      5
+    ],
+    "features_shape": [
+      1,
+      10,
+      110,
+      282
+    ],
+    "input_sha256": "f9b1f6438118363856996f9aa7b9f9f954b25325e8b94ea4d059b00456280b9c",
+    "sha256_encoding": "maps then features: name NUL dtype.str NUL JSON shape NUL C-order bytes"
+  },
+  "passes": [
+    {
+      "number": 1,
+      "outer_training": false,
+      "dropout_training_arguments": {
+        "fara_block_0/dropout_0": false,
+        "fara_block_0/dropout_1": false,
+        "fara_block_1/dropout_0": false,
+        "fara_block_1/dropout_1": false,
+        "fara_block_2/dropout_0": false,
+        "fara_block_2/dropout_1": false
+      }
+    },
+    {
+      "number": 2,
+      "outer_training": false,
+      "dropout_training_arguments": {
+        "fara_block_0/dropout_0": false,
+        "fara_block_0/dropout_1": false,
+        "fara_block_1/dropout_0": false,
+        "fara_block_1/dropout_1": false,
+        "fara_block_2/dropout_0": false,
+        "fara_block_2/dropout_1": false
+      }
+    },
+    {
+      "number": 3,
+      "outer_training": true,
+      "dropout_training_arguments": {
+        "fara_block_0/dropout_0": true,
+        "fara_block_0/dropout_1": true,
+        "fara_block_1/dropout_0": true,
+        "fara_block_1/dropout_1": true,
+        "fara_block_2/dropout_0": true,
+        "fara_block_2/dropout_1": true
+      }
+    }
+  ],
+  "comparisons": {
+    "pass1_vs_pass2": {
+      "final_softmax": {
+        "max_absolute_difference": 0.0,
+        "argmax_discrepancies": 0,
+        "shape": [
+          1,
+          110,
+          4
+        ]
+      },
+      "fara_mlp": {
+        "fara_block_0": {
+          "max_absolute_difference": 0.0,
+          "argmax_discrepancies": 0,
+          "shape": [
+            1,
+            110,
+            512
+          ]
+        },
+        "fara_block_1": {
+          "max_absolute_difference": 0.0,
+          "argmax_discrepancies": 0,
+          "shape": [
+            1,
+            110,
+            512
+          ]
+        },
+        "fara_block_2": {
+          "max_absolute_difference": 0.0,
+          "argmax_discrepancies": 0,
+          "shape": [
+            1,
+            110,
+            512
+          ]
+        }
+      }
+    },
+    "pass1_vs_pass3": {
+      "final_softmax": {
+        "max_absolute_difference": 0.7315725088119507,
+        "argmax_discrepancies": 22,
+        "shape": [
+          1,
+          110,
+          4
+        ]
+      },
+      "fara_mlp": {
+        "fara_block_0": {
+          "max_absolute_difference": 3.5403170585632324,
+          "argmax_discrepancies": 88,
+          "shape": [
+            1,
+            110,
+            512
+          ]
+        },
+        "fara_block_1": {
+          "max_absolute_difference": 3.866032123565674,
+          "argmax_discrepancies": 107,
+          "shape": [
+            1,
+            110,
+            512
+          ]
+        },
+        "fara_block_2": {
+          "max_absolute_difference": 3.361727476119995,
+          "argmax_discrepancies": 101,
+          "shape": [
+            1,
+            110,
+            512
+          ]
+        }
+      }
+    }
+  },
+  "forward_passes": 3,
+  "limitations": [
+    "Pass 1 versus 3 changes all layers controlled by outer training, including batch normalization and other dropout; output differences do not isolate FARA dropout.",
+    "Pass 1 versus 2 detects realized stochastic variation but identical outputs alone do not prove dropout is disabled.",
+    "Dropout training arguments are reported as observed during eager calls. In-memory batch-normalization state may change on the final training=True pass; no weights are saved."
+  ]
+}

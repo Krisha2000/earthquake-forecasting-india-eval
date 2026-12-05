@@ -1,0 +1,15 @@
+model,comparison,metric,point_difference,ci95_low,ci95_high,resampling,replicates,valid_replicates,undefined_replicates
+E2,model_minus_cell_climatology,mge6_brier,0.007009752423520692,0.0014256625224130031,0.01390922639628363,paired circular 365-origin temporal blocks plus 3x3 spatial tiles,2000,2000,0
+E2,model_minus_cell_climatology,mge6_log_loss,0.03114962581878529,0.01632602261629463,0.0494170071581087,paired circular 365-origin temporal blocks plus 3x3 spatial tiles,2000,2000,0
+E2,model_minus_cell_climatology,mge6_average_precision,-0.16426860270637514,-0.4383792469703873,0.002865511306339356,paired circular 365-origin temporal blocks plus 3x3 spatial tiles,2000,1993,7
+E2,model_minus_cell_climatology,threshold_recall,0.0,0.0,0.0,paired circular 365-origin temporal blocks plus 3x3 spatial tiles,2000,1993,7
+E2,model_minus_cell_climatology,cell_days_alarm_fraction,0.029708039297080394,0.0045914844188095815,0.06140466721015089,paired circular 365-origin temporal blocks plus 3x3 spatial tiles,2000,2000,0
+E2,corrected_information_gain_vs_cell_climatology,information_gain_nats_per_region_day,-0.03114962581878529,-0.049417007158108706,-0.016326022616294632,negative of paired log-loss-difference interval,2000,2000,0
+E2,model_minus_cell_climatology,molchan_area_skill_score,0.2620900679584401,0.23683375881017513,0.28811530455150003,"paired bootstrap of 1,268 unique event IDs; alarm fractions fixed",2000,2000,0
+E3,model_minus_cell_climatology,mge6_brier,0.005801253022424985,0.0001645016512315153,0.013371116757520056,paired circular 365-origin temporal blocks plus 3x3 spatial tiles,2000,2000,0
+E3,model_minus_cell_climatology,mge6_log_loss,0.02400002631749451,0.009171405926852814,0.042968049530524764,paired circular 365-origin temporal blocks plus 3x3 spatial tiles,2000,2000,0
+E3,model_minus_cell_climatology,mge6_average_precision,-0.15803006574012227,-0.40974755998677864,0.024878706396755903,paired circular 365-origin temporal blocks plus 3x3 spatial tiles,2000,1993,7
+E3,model_minus_cell_climatology,threshold_recall,0.0,0.0,0.0,paired circular 365-origin temporal blocks plus 3x3 spatial tiles,2000,1993,7
+E3,model_minus_cell_climatology,cell_days_alarm_fraction,0.015442092154420925,0.0,0.03930585933003336,paired circular 365-origin temporal blocks plus 3x3 spatial tiles,2000,2000,0
+E3,corrected_information_gain_vs_cell_climatology,information_gain_nats_per_region_day,-0.02400002631749451,-0.04296804953052477,-0.009171405926852814,negative of paired log-loss-difference interval,2000,2000,0
+E3,model_minus_cell_climatology,molchan_area_skill_score,0.0539585387604056,0.04055159869731409,0.06815412235662008,"paired bootstrap of 1,268 unique event IDs; alarm fractions fixed",2000,2000,0

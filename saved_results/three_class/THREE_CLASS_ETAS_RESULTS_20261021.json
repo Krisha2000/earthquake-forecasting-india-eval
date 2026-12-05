@@ -1,0 +1,2215 @@
+{
+  "E2_minus_E3_paired": {
+    "Mge6_f1": {
+      "differences": [
+        -0.007235532025272717,
+        -0.03910246329956396,
+        -0.0976878155067861,
+        -0.031242876250624385,
+        0.02409266096925361
+      ],
+      "exact_two_sided_sign_flip_p": 0.1875,
+      "mean_difference": -0.03023520522259871,
+      "pairs": 5,
+      "positive_pairs": 1
+    },
+    "Mge6_recall": {
+      "differences": [
+        -0.10583359897991712,
+        0.15173732865795342,
+        0.10423971947720756,
+        0.17054510678992663,
+        0.1287854638189353
+      ],
+      "exact_two_sided_sign_flip_p": 0.1875,
+      "mean_difference": 0.08989480395282115,
+      "pairs": 5,
+      "positive_pairs": 4
+    },
+    "macro_f1_three": {
+      "differences": [
+        -0.021320648824761812,
+        -0.027409538384285947,
+        -0.0644018649616685,
+        0.0005644907363011598,
+        0.0027656046428174985
+      ],
+      "exact_two_sided_sign_flip_p": 0.25,
+      "mean_difference": -0.02196039135831952,
+      "pairs": 5,
+      "positive_pairs": 2
+    }
+  },
+  "ETAS_saved_array_recomputed": {
+    "accuracy": 0.8541305424820411,
+    "class_metrics": [
+      {
+        "f1": 0.9242445807654536,
+        "fn": 2006,
+        "fp": 19284,
+        "precision": 0.8707134093606066,
+        "recall": 0.9847890869660826,
+        "tp": 129873
+      },
+      {
+        "f1": 0.415190656663315,
+        "fn": 18412,
+        "fp": 4271,
+        "precision": 0.653412318428954,
+        "recall": 0.30426239419588874,
+        "tp": 8052
+      },
+      {
+        "f1": 0.0,
+        "fn": 3137,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tp": 0
+      }
+    ],
+    "complete_record_passed": true,
+    "confusion_matrix_true_rows_predicted_columns": [
+      [
+        129873,
+        2006,
+        0
+      ],
+      [
+        18412,
+        8052,
+        0
+      ],
+      [
+        872,
+        2265,
+        0
+      ]
+    ],
+    "macro_f1_three_classes_zero_undefined": 0.4464784124762562,
+    "multiclass_brier_mean": 0.20796886086463928,
+    "predicted_class_counts": [
+      149157,
+      12323,
+      0
+    ],
+    "probability_entries": 484440,
+    "protected_files": 506,
+    "protected_mismatches": [],
+    "simulations_per_origin": 500
+  },
+  "analysis_type": "read-only recomputation from saved JSON, NumPy arrays, and recorded completion/reload manifests; no model imports or inference",
+  "created_utc": "2026-10-21",
+  "input_sha256": {
+    "etas_daily_test_20261021T022433Z/COMPLETE.json": "fa4999c5162c547e0c7e0252a9e4c242a3074cd351632dc89c646b5e51958ed1",
+    "etas_daily_test_20261021T022433Z/LABELS.npy": "5d8ab8b8ff8642ed13bc2e5aef2105f972f5aa16daec40b4b8cc2e2f7b733b17",
+    "etas_daily_test_20261021T022433Z/METRICS.json": "adb931262fbaad68eacb53647696fc71232bb177e1b6f17fd69e49b907156e64",
+    "etas_daily_test_20261021T022433Z/PREDICTIONS.npy": "20128624087acfb81cb53e464a671254d0b10ae5c4bb8726fa84917540871d63",
+    "three_class_campaign_20261018T102234Z/CAMPAIGN_COMPLETE.json": "cecf60c2aa36dcc119692dead2c4a91eed3a716a03c1a6ad9c9a641ebc1f949e",
+    "three_class_campaign_20261018T102234Z/E2_seed_101/reload/RESULT.json": "75294f4c947c8024aae75384aa10738df8bec5329e781622f6462609b18abe34",
+    "three_class_campaign_20261018T102234Z/E2_seed_101/train/METRICS.json": "07004b0df170c8756bca617bb22a7c41cf55298800b1b065f83e8cf375753416",
+    "three_class_campaign_20261018T102234Z/E2_seed_202/reload/RESULT.json": "a958d2722e11ea79f27d89e4f5d753098b502cd9532b5b98865ce418a112534d",
+    "three_class_campaign_20261018T102234Z/E2_seed_202/train/METRICS.json": "16b43ac0014eeb4e233cf4137f4004f81d9b73c6a2f52c2edb9804eb446ba3dd",
+    "three_class_campaign_20261018T102234Z/E2_seed_303/reload/RESULT.json": "9f082b53b0038d8f04746344ccfdf292b2b152005e09851173690f1695e0495a",
+    "three_class_campaign_20261018T102234Z/E2_seed_303/train/METRICS.json": "6a8cfd0424642bbfe3464768a37284f628448a270876541bdbce4c2a1c4685f4",
+    "three_class_campaign_20261018T102234Z/E2_seed_404/reload/RESULT.json": "db0a385a6cf54962d5b9d8f6162707e73f907b829645303c2d90147d37798ee4",
+    "three_class_campaign_20261018T102234Z/E2_seed_404/train/METRICS.json": "788fc69464db487ce121ddf8f05589cd100ba4479996d72a0072d396ad0eb80b",
+    "three_class_campaign_20261018T102234Z/E2_seed_42/reload/RESULT.json": "471bec25f77832b696311be32b1b94a2859ee81125ec4b141778aed5efb67a34",
+    "three_class_campaign_20261018T102234Z/E2_seed_42/train/METRICS.json": "421d6cc449155e8e7989d1ffb757b9db9ce0ab10f9a27b862e8c23ab7fe2bb63",
+    "three_class_campaign_20261018T102234Z/E3_seed_101/reload/RESULT.json": "d7dd21d4a8118dc17825d822d862961d8587793c6f38ea19d2e27faf682962f2",
+    "three_class_campaign_20261018T102234Z/E3_seed_101/train/METRICS.json": "fb21f1063848f1e703b5b3e6f1640564fd4311819d9520e4bcb0d9ef1623228b",
+    "three_class_campaign_20261018T102234Z/E3_seed_202/reload/RESULT.json": "3b3b189c456af6c66d6d9e299e0eeca848c312ab5ccae710f22d94e475e59cbf",
+    "three_class_campaign_20261018T102234Z/E3_seed_202/train/METRICS.json": "4c7dc9a74308cf70cee2765361ac91fcfb4e11e762d9b55a03ac09ed590be638",
+    "three_class_campaign_20261018T102234Z/E3_seed_303/reload/RESULT.json": "1d3abdd0a55c6d9505b6bcca8cb560b2b3e5c1f8f56051f95b57f7c9882143a7",
+    "three_class_campaign_20261018T102234Z/E3_seed_303/train/METRICS.json": "95c63877bcb465462a0cc4eb166454ecefd8bfbc4b141ed727e442b855f2a967",
+    "three_class_campaign_20261018T102234Z/E3_seed_404/reload/RESULT.json": "288321ef218dd2a54526139217ff47068ca0d4d041c255e0759fe9770c2ef920",
+    "three_class_campaign_20261018T102234Z/E3_seed_404/train/METRICS.json": "1f8f724897c9746fd6781dc893ff2f7f001154d2112f0494e22d8c2b2bb5adb3",
+    "three_class_campaign_20261018T102234Z/E3_seed_42/reload/RESULT.json": "e57e220ea5e3e698b2b597772670c9bb80651c3b1d66497ee1f09d4ccaa46774",
+    "three_class_campaign_20261018T102234Z/E3_seed_42/train/METRICS.json": "a58be4ed6fb20a3e743e497fbb1a4b824bd90dc2e7c38158ea49d5453056f07b",
+    "three_class_campaign_20261018T102234Z/PROTECTED_AFTER.json": "59c0c9a9a2a0cf2d38c5b2b5280d0723457a009f8e88882785f7057217228f31",
+    "three_class_campaign_e01_20261018T170650Z/CAMPAIGN_COMPLETE.json": "0680966f5835e08d6ca20f1633f4175e14e31319ab5f7ac2522d8568d1f5fdfe",
+    "three_class_campaign_e01_20261018T170650Z/E0_seed_101/reload/RESULT.json": "29a2a9267217615d92eaf3a26bb843114cd50d99a652631b2ce49354edfe19f3",
+    "three_class_campaign_e01_20261018T170650Z/E0_seed_101/train/METRICS.json": "1a70140605b5d940a58bc415a19b04238c3d6635f75c6f469b607fbcbb1f0693",
+    "three_class_campaign_e01_20261018T170650Z/E0_seed_202/reload/RESULT.json": "076011e27b2df1c0b6b7c0ddf186acaec6afc2914a0ffb9f3177cb2aefc13723",
+    "three_class_campaign_e01_20261018T170650Z/E0_seed_202/train/METRICS.json": "8269c71e6d0f38527228a169b460b8ef985428087ec6cdcbf6e845e4596ad38a",
+    "three_class_campaign_e01_20261018T170650Z/E0_seed_303/reload/RESULT.json": "aec4a18ca80854af971095523d9b5ea3ae7ff03fe0378df87b4606146171e31f",
+    "three_class_campaign_e01_20261018T170650Z/E0_seed_303/train/METRICS.json": "8fa612355bd2a1f4ee948d680642139b739b234e57434582dbf981c44e20aa73",
+    "three_class_campaign_e01_20261018T170650Z/E0_seed_404/reload/RESULT.json": "704bb028e8f9b3f23fdf0bdc53a4fb6ef698e2b8d619f42c8777cfb0ce86c111",
+    "three_class_campaign_e01_20261018T170650Z/E0_seed_404/train/METRICS.json": "4466b6b2c5749ef9a8f2e4d9fa3895391fbfb9d2db8866da8ee24f814a1c0005",
+    "three_class_campaign_e01_20261018T170650Z/E0_seed_42/reload/RESULT.json": "2e1582c39fdaf7adb9ff291aff28739ded2165afc4fd4e812063b4c6bb507acc",
+    "three_class_campaign_e01_20261018T170650Z/E0_seed_42/train/METRICS.json": "57f2447829154ac5fda775017d3763e0aea95adf2b7f89837ab7871dfc3610ea",
+    "three_class_campaign_e01_20261018T170650Z/E1_seed_101/reload/RESULT.json": "46b796a767eec6dcdcf39a71fa6fec81aea35f9d1c6fe246b9abe79a02851dce",
+    "three_class_campaign_e01_20261018T170650Z/E1_seed_101/train/METRICS.json": "83f2b857fc738d57a3b495cbcf4c8f635111edde31c38e765344190a129cdc8c",
+    "three_class_campaign_e01_20261018T170650Z/E1_seed_202/reload/RESULT.json": "6141dd7e17f7b257b0f875fd79d55ca82d64ae290ca56d8c20e9b308905d1c0c",
+    "three_class_campaign_e01_20261018T170650Z/E1_seed_202/train/METRICS.json": "6ab82a4f1f807d992c0d34d82a2037263fc7c16e60f3bc3152863dc7c14f6563",
+    "three_class_campaign_e01_20261018T170650Z/E1_seed_303/reload/RESULT.json": "c34075a007cd432d5dfdbd0d2fc0486ced6b5ebfa49bf0e493e0684013d69465",
+    "three_class_campaign_e01_20261018T170650Z/E1_seed_303/train/METRICS.json": "7f98292177a12567a94ea71b32f5db33e4849f3f550bc701995269c6165b8c8b",
+    "three_class_campaign_e01_20261018T170650Z/E1_seed_404/reload/RESULT.json": "bed54dc53353e9e056ec5edb9664763fb3716ea918993a91344b0c118bee2716",
+    "three_class_campaign_e01_20261018T170650Z/E1_seed_404/train/METRICS.json": "cc8527f77dc9106fd4ef1bb2f96ed332b2e27c6d378cbcf7966876b76bd45f11",
+    "three_class_campaign_e01_20261018T170650Z/E1_seed_42/reload/RESULT.json": "595ddeb4c4924f37dc149a821e8dec7855fddb4c7e3a75bc79fbcdf3bf056f58",
+    "three_class_campaign_e01_20261018T170650Z/E1_seed_42/train/METRICS.json": "c0679e3e23d2225cf6f86b0be1528bba43a529e820b37498347655f38e9d504e",
+    "three_class_campaign_e01_20261018T170650Z/PROTECTED_AFTER.json": "59c0c9a9a2a0cf2d38c5b2b5280d0723457a009f8e88882785f7057217228f31",
+    "three_class_campaign_sa_20261019T033507Z/CAMPAIGN_COMPLETE.json": "15b4c59683b85c3d657efa54d2010e00373d4aed1e86d5688c69f72dfd1a8a68",
+    "three_class_campaign_sa_20261019T033507Z/PROTECTED_AFTER.json": "59c0c9a9a2a0cf2d38c5b2b5280d0723457a009f8e88882785f7057217228f31",
+    "three_class_campaign_sa_20261019T033507Z/SA_seed_101/reload/RESULT.json": "5b71826eead7b0038c3e0e11f0df310b32c5bbd1198770eabbbfeff4736a4c19",
+    "three_class_campaign_sa_20261019T033507Z/SA_seed_101/train/METRICS.json": "8debc1e81828e9182da9fed9cd498e9b200b89cc9f276cb596ccce08b72690cc",
+    "three_class_campaign_sa_20261019T033507Z/SA_seed_202/reload/RESULT.json": "0d51aadc614712279e126ce04683f2e415521c753d457a6dcf2dfb7ae1944b44",
+    "three_class_campaign_sa_20261019T033507Z/SA_seed_202/train/METRICS.json": "8845f2c67c43d3fece3d7e431a537111ea126958ac8aaa715cae41e0288a7bcc",
+    "three_class_campaign_sa_20261019T033507Z/SA_seed_303/reload/RESULT.json": "f0efe8159f09abb5c9a8db9a372c6df273a3fa391eab4fbf2387c81d18c2f185",
+    "three_class_campaign_sa_20261019T033507Z/SA_seed_303/train/METRICS.json": "120bdc1107f2e7730dffdf881e57d4a77fa186af30da7a03e5103ceb170b2a12",
+    "three_class_campaign_sa_20261019T033507Z/SA_seed_404/reload/RESULT.json": "975d6f79442f7222b389770ace7a37a4c7f1cbc78a4ecf1d0ca459a6ae21f5c2",
+    "three_class_campaign_sa_20261019T033507Z/SA_seed_404/train/METRICS.json": "488125446a02f23da45ca9804f24e2a3b32e2a10124b513d9002343b520c7ae3",
+    "three_class_campaign_sa_20261019T033507Z/SA_seed_42/reload/RESULT.json": "1ea3021b48bab110e9053ce403c887aeb5fe1852265255f5423931a397359750",
+    "three_class_campaign_sa_20261019T033507Z/SA_seed_42/train/METRICS.json": "86ceaf37f3eaee390a17e718ac23007b05c9650ee0afd19fe2f3b9d5e0dac2de"
+  },
+  "limitations": [
+    "three-class protocol was introduced after earlier four-class test results were inspected; results are exploratory, not confirmatory",
+    "ETAS class M>=6 had zero predicted decisions; precision is mathematically undefined, recall is zero, and its zero F1 contribution is a disclosed convention",
+    "test support for M>=7 is zero; no M>=7 sensitivity estimate is possible",
+    "region-day windows overlap and are not independent earthquake events",
+    "sample SD is across five training seeds only, not event-level uncertainty"
+  ],
+  "model_summaries": {
+    "E0": {
+      "runs": [
+        {
+          "confusion_matrix": [
+            [
+              124091,
+              6574,
+              1214
+            ],
+            [
+              14345,
+              9390,
+              2729
+            ],
+            [
+              535,
+              1267,
+              1335
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.8348773841961853,
+            "class2_false_positives": 3943,
+            "confusion_matrix": [
+              [
+                124091,
+                6574,
+                1214
+              ],
+              [
+                14345,
+                9390,
+                2729
+              ],
+              [
+                535,
+                1267,
+                1335
+              ]
+            ],
+            "loss": 0.41029080780006616,
+            "macro_f1_three": 0.5544653105869642,
+            "per_class_f1": [
+              0.9163079195126453,
+              0.4297974596635771,
+              0.3172905525846702
+            ],
+            "per_class_precision": [
+              0.8929273013794244,
+              0.5449480587313563,
+              0.2529367184539598
+            ],
+            "per_class_recall": [
+              0.9409458670447911,
+              0.3548216444981862,
+              0.4255658272234619
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 42
+        },
+        {
+          "confusion_matrix": [
+            [
+              124301,
+              6720,
+              858
+            ],
+            [
+              14334,
+              11002,
+              1128
+            ],
+            [
+              620,
+              2084,
+              433
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.8405746841714145,
+            "class2_false_positives": 1986,
+            "confusion_matrix": [
+              [
+                124301,
+                6720,
+                858
+              ],
+              [
+                14334,
+                11002,
+                1128
+              ],
+              [
+                620,
+                2084,
+                433
+              ]
+            ],
+            "loss": 0.4109939057371656,
+            "macro_f1_three": 0.5161070755636262,
+            "per_class_f1": [
+              0.916897179992181,
+              0.47555651610114547,
+              0.1558675305975522
+            ],
+            "per_class_precision": [
+              0.8926142687874762,
+              0.5554882358881147,
+              0.17899958660603554
+            ],
+            "per_class_recall": [
+              0.9425382358070655,
+              0.4157345828295042,
+              0.13802996493465094
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 101
+        },
+        {
+          "confusion_matrix": [
+            [
+              126751,
+              4130,
+              998
+            ],
+            [
+              15760,
+              8455,
+              2249
+            ],
+            [
+              592,
+              1450,
+              1095
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.8440735694822888,
+            "class2_false_positives": 3247,
+            "confusion_matrix": [
+              [
+                126751,
+                4130,
+                998
+              ],
+              [
+                15760,
+                8455,
+                2249
+              ],
+              [
+                592,
+                1450,
+                1095
+              ]
+            ],
+            "loss": 0.41520077920591947,
+            "macro_f1_three": 0.5440822885751101,
+            "per_class_f1": [
+              0.9218857961612033,
+              0.4175411738561446,
+              0.29281989570798234
+            ],
+            "per_class_precision": [
+              0.88573265410229,
+              0.6024225151407196,
+              0.2521879318286504
+            ],
+            "per_class_recall": [
+              0.9611158713669349,
+              0.31949062877871826,
+              0.34905961109340133
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 202
+        },
+        {
+          "confusion_matrix": [
+            [
+              123295,
+              7288,
+              1296
+            ],
+            [
+              14085,
+              10830,
+              1549
+            ],
+            [
+              554,
+              1908,
+              675
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.8347783007183552,
+            "class2_false_positives": 2845,
+            "confusion_matrix": [
+              [
+                123295,
+                7288,
+                1296
+              ],
+              [
+                14085,
+                10830,
+                1549
+              ],
+              [
+                554,
+                1908,
+                675
+              ]
+            ],
+            "loss": 0.40621315741379543,
+            "macro_f1_three": 0.5275433249696062,
+            "per_class_f1": [
+              0.913929276943661,
+              0.46590664659066466,
+              0.20279405137449302
+            ],
+            "per_class_precision": [
+              0.8938695318050662,
+              0.540796963946869,
+              0.19176136363636365
+            ],
+            "per_class_recall": [
+              0.9349100311649315,
+              0.40923518742442566,
+              0.21517373286579536
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 303
+        },
+        {
+          "confusion_matrix": [
+            [
+              123843,
+              6725,
+              1311
+            ],
+            [
+              14212,
+              10460,
+              1792
+            ],
+            [
+              558,
+              1702,
+              877
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.8371315333168194,
+            "class2_false_positives": 3103,
+            "confusion_matrix": [
+              [
+                123843,
+                6725,
+                1311
+              ],
+              [
+                14212,
+                10460,
+                1792
+              ],
+              [
+                558,
+                1702,
+                877
+              ]
+            ],
+            "loss": 0.4168995598090708,
+            "macro_f1_three": 0.5411433159020647,
+            "per_class_f1": [
+              0.9156869704094761,
+              0.4612908204890741,
+              0.24645215680764368
+            ],
+            "per_class_precision": [
+              0.8934443378326709,
+              0.553820087891142,
+              0.22035175879396984
+            ],
+            "per_class_recall": [
+              0.9390653553636288,
+              0.3952539298669891,
+              0.279566464775263
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 404
+        }
+      ],
+      "summary": {
+        "Mge6_f1": {
+          "mean": 0.24304483741446828,
+          "sample_sd": 0.06561554898686586
+        },
+        "Mge6_false_positives": {
+          "mean": 3024.8,
+          "sample_sd": 708.8746010402687
+        },
+        "Mge6_precision": {
+          "mean": 0.21924747186379584,
+          "sample_sd": 0.033899251840362084
+        },
+        "Mge6_recall": {
+          "mean": 0.2814791201785145,
+          "sample_sd": 0.11214480000975631
+        },
+        "accuracy": {
+          "mean": 0.8382870943770127,
+          "sample_sd": 0.003999669956119489
+        },
+        "confusion_matrix_mean": [
+          [
+            124456.2,
+            6287.4,
+            1135.4
+          ],
+          [
+            14547.2,
+            10027.4,
+            1889.4
+          ],
+          [
+            571.8,
+            1682.2,
+            883.0
+          ]
+        ],
+        "macro_f1_three": {
+          "mean": 0.5366682631194742,
+          "sample_sd": 0.014981285820729435
+        }
+      }
+    },
+    "E1": {
+      "runs": [
+        {
+          "confusion_matrix": [
+            [
+              120223,
+              10449,
+              1207
+            ],
+            [
+              13135,
+              12430,
+              899
+            ],
+            [
+              364,
+              2359,
+              414
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.8240463215258855,
+            "class2_false_positives": 2106,
+            "confusion_matrix": [
+              [
+                120223,
+                10449,
+                1207
+              ],
+              [
+                13135,
+                12430,
+                899
+              ],
+              [
+                364,
+                2359,
+                414
+              ]
+            ],
+            "loss": 0.42009499705543546,
+            "macro_f1_three": 0.510830020565206,
+            "per_class_f1": [
+              0.9052902662264073,
+              0.4808324629608139,
+              0.14636733250839667
+            ],
+            "per_class_precision": [
+              0.8990517641076262,
+              0.4925112924954434,
+              0.16428571428571428
+            ],
+            "per_class_recall": [
+              0.911615950985373,
+              0.46969467956469163,
+              0.13197322282435447
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 42
+        },
+        {
+          "confusion_matrix": [
+            [
+              125413,
+              6012,
+              454
+            ],
+            [
+              14701,
+              10744,
+              1019
+            ],
+            [
+              746,
+              1928,
+              463
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.8460490463215259,
+            "class2_false_positives": 1473,
+            "confusion_matrix": [
+              [
+                125413,
+                6012,
+                454
+              ],
+              [
+                14701,
+                10744,
+                1019
+              ],
+              [
+                746,
+                1928,
+                463
+              ]
+            ],
+            "loss": 0.38349263151299695,
+            "macro_f1_three": 0.5260455185405946,
+            "per_class_f1": [
+              0.9196557881344436,
+              0.4759457783290511,
+              0.18253498915828897
+            ],
+            "per_class_precision": [
+              0.8903379241800369,
+              0.5750374652108756,
+              0.23915289256198347
+            ],
+            "per_class_recall": [
+              0.9509702075387286,
+              0.40598548972188636,
+              0.1475932419509085
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 101
+        },
+        {
+          "confusion_matrix": [
+            [
+              123843,
+              7285,
+              751
+            ],
+            [
+              14784,
+              11188,
+              492
+            ],
+            [
+              616,
+              2316,
+              205
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.8374783254892246,
+            "class2_false_positives": 1243,
+            "confusion_matrix": [
+              [
+                123843,
+                7285,
+                751
+              ],
+              [
+                14784,
+                11188,
+                492
+              ],
+              [
+                616,
+                2316,
+                205
+              ]
+            ],
+            "loss": 0.4026951564725508,
+            "macro_f1_three": 0.4921724365480958,
+            "per_class_f1": [
+              0.9135592095071592,
+              0.4735360717838021,
+              0.08942202835332606
+            ],
+            "per_class_precision": [
+              0.8894019807099818,
+              0.5381692241089038,
+              0.14157458563535913
+            ],
+            "per_class_recall": [
+              0.9390653553636288,
+              0.42276299879081014,
+              0.0653490596110934
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 202
+        },
+        {
+          "confusion_matrix": [
+            [
+              123904,
+              7096,
+              879
+            ],
+            [
+              15030,
+              10175,
+              1259
+            ],
+            [
+              674,
+              1999,
+              464
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.8331867723557097,
+            "class2_false_positives": 2138,
+            "confusion_matrix": [
+              [
+                123904,
+                7096,
+                879
+              ],
+              [
+                15030,
+                10175,
+                1259
+              ],
+              [
+                674,
+                1999,
+                464
+              ]
+            ],
+            "loss": 0.4006355038071907,
+            "macro_f1_three": 0.5064817859851739,
+            "per_class_f1": [
+              0.9127803541237702,
+              0.44496435912012944,
+              0.16170064471162224
+            ],
+            "per_class_precision": [
+              0.8875136095352701,
+              0.5280228334198236,
+              0.17832436587240585
+            ],
+            "per_class_recall": [
+              0.9395279005755276,
+              0.3844845828295042,
+              0.14791201785145042
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 303
+        },
+        {
+          "confusion_matrix": [
+            [
+              119870,
+              10666,
+              1343
+            ],
+            [
+              13108,
+              11677,
+              1679
+            ],
+            [
+              476,
+              2100,
+              561
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.8181075055734456,
+            "class2_false_positives": 3022,
+            "confusion_matrix": [
+              [
+                119870,
+                10666,
+                1343
+              ],
+              [
+                13108,
+                11677,
+                1679
+              ],
+              [
+                476,
+                2100,
+                561
+              ]
+            ],
+            "loss": 0.42606832916736015,
+            "macro_f1_three": 0.5097554206511387,
+            "per_class_f1": [
+              0.9035438486731767,
+              0.4587581275659536,
+              0.1669642857142857
+            ],
+            "per_class_precision": [
+              0.89821211803318,
+              0.477723683672217,
+              0.1565727044376221
+            ],
+            "per_class_recall": [
+              0.9089392549230734,
+              0.44124093107617895,
+              0.17883328020401656
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 404
+        }
+      ],
+      "summary": {
+        "Mge6_f1": {
+          "mean": 0.14939785608918393,
+          "sample_sd": 0.03593150300041953
+        },
+        "Mge6_false_positives": {
+          "mean": 1996.4,
+          "sample_sd": 693.8078264188147
+        },
+        "Mge6_precision": {
+          "mean": 0.17598205255861696,
+          "sample_sd": 0.037727451417840625
+        },
+        "Mge6_recall": {
+          "mean": 0.13433216448836466,
+          "sample_sd": 0.042145139865265455
+        },
+        "accuracy": {
+          "mean": 0.8317735942531582,
+          "sample_sd": 0.011009113113518362
+        },
+        "confusion_matrix_mean": [
+          [
+            122650.6,
+            8301.6,
+            926.8
+          ],
+          [
+            14151.6,
+            11242.8,
+            1069.6
+          ],
+          [
+            575.2,
+            2140.4,
+            421.4
+          ]
+        ],
+        "macro_f1_three": {
+          "mean": 0.5090570364580418,
+          "sample_sd": 0.01208264629242696
+        }
+      }
+    },
+    "E2": {
+      "runs": [
+        {
+          "confusion_matrix": [
+            [
+              118295,
+              13447,
+              137
+            ],
+            [
+              14273,
+              10035,
+              2156
+            ],
+            [
+              623,
+              1706,
+              808
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.7997151350012386,
+            "class2_false_positives": 2293,
+            "confusion_matrix": [
+              [
+                118295,
+                13447,
+                137
+              ],
+              [
+                14273,
+                10035,
+                2156
+              ],
+              [
+                623,
+                1706,
+                808
+              ]
+            ],
+            "loss": 0.3142652740743097,
+            "macro_f1_three": 0.5133919958931152,
+            "per_class_f1": [
+              0.8925566831403026,
+              0.38856191434987997,
+              0.2590573901891632
+            ],
+            "per_class_precision": [
+              0.8881606114527257,
+              0.3984040019056694,
+              0.2605611093195743
+            ],
+            "per_class_recall": [
+              0.8969964892060146,
+              0.37919437726723093,
+              0.2575709276378706
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 42
+        },
+        {
+          "confusion_matrix": [
+            [
+              116017,
+              13139,
+              2723
+            ],
+            [
+              10621,
+              10665,
+              5178
+            ],
+            [
+              306,
+              993,
+              1838
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.7958880356700521,
+            "class2_false_positives": 7901,
+            "confusion_matrix": [
+              [
+                116017,
+                13139,
+                2723
+              ],
+              [
+                10621,
+                10665,
+                5178
+              ],
+              [
+                306,
+                993,
+                1838
+              ]
+            ],
+            "loss": 0.28309710967768115,
+            "macro_f1_three": 0.5326983447065942,
+            "per_class_f1": [
+              0.8964968337435235,
+              0.41610581143559433,
+              0.2854923889406648
+            ],
+            "per_class_precision": [
+              0.9139226745651626,
+              0.430092349881034,
+              0.18872574186261423
+            ],
+            "per_class_recall": [
+              0.8797230794895321,
+              0.4030003022974607,
+              0.5859101051960471
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 101
+        },
+        {
+          "confusion_matrix": [
+            [
+              106009,
+              18638,
+              7232
+            ],
+            [
+              8884,
+              9513,
+              8067
+            ],
+            [
+              209,
+              913,
+              2015
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.7278734208570721,
+            "class2_false_positives": 15299,
+            "confusion_matrix": [
+              [
+                106009,
+                18638,
+                7232
+              ],
+              [
+                8884,
+                9513,
+                8067
+              ],
+              [
+                209,
+                913,
+                2015
+              ]
+            ],
+            "loss": 0.31598480579904437,
+            "macro_f1_three": 0.4660442768167545,
+            "per_class_f1": [
+              0.8584385033666557,
+              0.3426379484224175,
+              0.19705637866119016
+            ],
+            "per_class_precision": [
+              0.921000503900888,
+              0.3273121387283237,
+              0.11637980824766085
+            ],
+            "per_class_recall": [
+              0.8038353339045641,
+              0.35946946795646917,
+              0.6423334395919669
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 202
+        },
+        {
+          "confusion_matrix": [
+            [
+              113962,
+              14639,
+              3278
+            ],
+            [
+              10186,
+              12544,
+              3734
+            ],
+            [
+              221,
+              1288,
+              1628
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.7934976467674015,
+            "class2_false_positives": 7012,
+            "confusion_matrix": [
+              [
+                113962,
+                14639,
+                3278
+              ],
+              [
+                10186,
+                12544,
+                3734
+              ],
+              [
+                221,
+                1288,
+                1628
+              ]
+            ],
+            "loss": 0.27870479108438595,
+            "macro_f1_three": 0.5408742384907987,
+            "per_class_f1": [
+              0.8894664543723269,
+              0.45668517338672976,
+              0.27647108771333956
+            ],
+            "per_class_precision": [
+              0.9163215913933537,
+              0.44058866917214007,
+              0.1884259259259259
+            ],
+            "per_class_recall": [
+              0.8641406137444172,
+              0.4740024183796856,
+              0.5189671660822441
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 303
+        },
+        {
+          "confusion_matrix": [
+            [
+              115840,
+              13484,
+              2555
+            ],
+            [
+              11290,
+              10778,
+              4396
+            ],
+            [
+              238,
+              1179,
+              1720
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.7947609611097349,
+            "class2_false_positives": 6951,
+            "confusion_matrix": [
+              [
+                115840,
+                13484,
+                2555
+              ],
+              [
+                11290,
+                10778,
+                4396
+              ],
+              [
+                238,
+                1179,
+                1720
+              ]
+            ],
+            "loss": 0.28088707327399776,
+            "macro_f1_three": 0.5334300685170518,
+            "per_class_f1": [
+              0.8936651147361396,
+              0.41529717753588286,
+              0.29132791327913277
+            ],
+            "per_class_precision": [
+              0.9094906098863137,
+              0.4236468692268386,
+              0.198362357282897
+            ],
+            "per_class_recall": [
+              0.8783809401041864,
+              0.407270253929867,
+              0.5482945489321007
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 404
+        }
+      ],
+      "summary": {
+        "Mge6_f1": {
+          "mean": 0.2618810317566981,
+          "sample_sd": 0.038235106096812216
+        },
+        "Mge6_false_positives": {
+          "mean": 7891.2,
+          "sample_sd": 4687.014209494142
+        },
+        "Mge6_precision": {
+          "mean": 0.19049098852773447,
+          "sample_sd": 0.05116548615938887
+        },
+        "Mge6_recall": {
+          "mean": 0.5106152374880459,
+          "sample_sd": 0.1487782828896299
+        },
+        "accuracy": {
+          "mean": 0.7823470398810999,
+          "sample_sd": 0.030540243691059198
+        },
+        "confusion_matrix_mean": [
+          [
+            114024.6,
+            14669.4,
+            3185.0
+          ],
+          [
+            11050.8,
+            10707.0,
+            4706.2
+          ],
+          [
+            319.4,
+            1215.8,
+            1601.8
+          ]
+        ],
+        "macro_f1_three": {
+          "mean": 0.5172877848848629,
+          "sample_sd": 0.03039512197532965
+        }
+      }
+    },
+    "E3": {
+      "runs": [
+        {
+          "confusion_matrix": [
+            [
+              117537,
+              11884,
+              2458
+            ],
+            [
+              13209,
+              11428,
+              1827
+            ],
+            [
+              249,
+              1748,
+              1140
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.8057034926925936,
+            "class2_false_positives": 4285,
+            "confusion_matrix": [
+              [
+                117537,
+                11884,
+                2458
+              ],
+              [
+                13209,
+                11428,
+                1827
+              ],
+              [
+                249,
+                1748,
+                1140
+              ]
+            ],
+            "loss": 0.29189315467061516,
+            "macro_f1_three": 0.534712644717877,
+            "per_class_f1": [
+              0.8942459124903946,
+              0.44359909944880055,
+              0.2662929222144359
+            ],
+            "per_class_precision": [
+              0.8972632543226841,
+              0.45602553870710294,
+              0.21013824884792626
+            ],
+            "per_class_recall": [
+              0.8912487962450428,
+              0.43183192261185005,
+              0.3634045266177877
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 42
+        },
+        {
+          "confusion_matrix": [
+            [
+              115147,
+              15534,
+              1198
+            ],
+            [
+              10657,
+              13112,
+              2695
+            ],
+            [
+              218,
+              1557,
+              1362
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.8027062174882338,
+            "class2_false_positives": 3893,
+            "confusion_matrix": [
+              [
+                115147,
+                15534,
+                1198
+              ],
+              [
+                10657,
+                13112,
+                2695
+              ],
+              [
+                218,
+                1557,
+                1362
+              ]
+            ],
+            "loss": 0.2760123815340425,
+            "macro_f1_three": 0.5601078830908801,
+            "per_class_f1": [
+              0.8929550486426963,
+              0.46277374838971536,
+              0.32459485224022877
+            ],
+            "per_class_precision": [
+              0.9137055434765359,
+              0.4341290600271496,
+              0.25918173168411035
+            ],
+            "per_class_recall": [
+              0.8731261231886805,
+              0.4954655380894801,
+              0.4341727765380937
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 101
+        },
+        {
+          "confusion_matrix": [
+            [
+              117099,
+              12756,
+              2024
+            ],
+            [
+              11783,
+              10076,
+              4605
+            ],
+            [
+              302,
+              1147,
+              1688
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.7980121377260342,
+            "class2_false_positives": 6629,
+            "confusion_matrix": [
+              [
+                117099,
+                12756,
+                2024
+              ],
+              [
+                11783,
+                10076,
+                4605
+              ],
+              [
+                302,
+                1147,
+                1688
+              ]
+            ],
+            "loss": 0.2876341951345199,
+            "macro_f1_three": 0.530446141778423,
+            "per_class_f1": [
+              0.8970938049436343,
+              0.3995004262236584,
+              0.29474419416797626
+            ],
+            "per_class_precision": [
+              0.9064512633143423,
+              0.4202010092163977,
+              0.20295779728267405
+            ],
+            "per_class_recall": [
+              0.8879275699694417,
+              0.38074365175332525,
+              0.5380937201147593
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 202
+        },
+        {
+          "confusion_matrix": [
+            [
+              113197,
+              17823,
+              859
+            ],
+            [
+              11794,
+              12655,
+              2015
+            ],
+            [
+              704,
+              1340,
+              1093
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.7861345058211543,
+            "class2_false_positives": 2874,
+            "confusion_matrix": [
+              [
+                113197,
+                17823,
+                859
+              ],
+              [
+                11794,
+                12655,
+                2015
+              ],
+              [
+                704,
+                1340,
+                1093
+              ]
+            ],
+            "loss": 0.29380602738572015,
+            "macro_f1_three": 0.5403097477544976,
+            "per_class_f1": [
+              0.8789474092882046,
+              0.4342678700113243,
+              0.30771396396396394
+            ],
+            "per_class_precision": [
+              0.9005688372648076,
+              0.39773084417625243,
+              0.2755230652886312
+            ],
+            "per_class_recall": [
+              0.8583398418247029,
+              0.4781967956469166,
+              0.3484220592923175
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 303
+        },
+        {
+          "confusion_matrix": [
+            [
+              110368,
+              19079,
+              2432
+            ],
+            [
+              9823,
+              13677,
+              2964
+            ],
+            [
+              241,
+              1580,
+              1316
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.7763252415159773,
+            "class2_false_positives": 5396,
+            "confusion_matrix": [
+              [
+                110368,
+                19079,
+                2432
+              ],
+              [
+                9823,
+                13677,
+                2964
+              ],
+              [
+                241,
+                1580,
+                1316
+              ]
+            ],
+            "loss": 0.27507815716554246,
+            "macro_f1_three": 0.5306644638742343,
+            "per_class_f1": [
+              0.8748568235233501,
+              0.4499013157894737,
+              0.26723525230987916
+            ],
+            "per_class_precision": [
+              0.9164341703201807,
+              0.39832828518173347,
+              0.19606674612634087
+            ],
+            "per_class_recall": [
+              0.8368883597843477,
+              0.5168152962515115,
+              0.4195090851131654
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 404
+        }
+      ],
+      "summary": {
+        "Mge6_f1": {
+          "mean": 0.2921162369792968,
+          "sample_sd": 0.025450749885348505
+        },
+        "Mge6_false_positives": {
+          "mean": 4615.4,
+          "sample_sd": 1442.8635763647235
+        },
+        "Mge6_precision": {
+          "mean": 0.22877351784593655,
+          "sample_sd": 0.03603344713620688
+        },
+        "Mge6_recall": {
+          "mean": 0.42072043353522476,
+          "sample_sd": 0.07495180018465833
+        },
+        "accuracy": {
+          "mean": 0.7937763190487986,
+          "sample_sd": 0.012276808762836365
+        },
+        "confusion_matrix_mean": [
+          [
+            114669.6,
+            15415.2,
+            1794.2
+          ],
+          [
+            11453.2,
+            12189.6,
+            2821.2
+          ],
+          [
+            342.8,
+            1474.4,
+            1319.8
+          ]
+        ],
+        "macro_f1_three": {
+          "mean": 0.5392481762431824,
+          "sample_sd": 0.012328638193391507
+        }
+      }
+    },
+    "ETAS": {
+      "max_single_probability_mc_se_bound": 0.022360679774997897,
+      "probability_entries": 484440,
+      "simulations_per_origin": 500,
+      "summary": {
+        "Mge6_f1": {
+          "mean": 0.0,
+          "sample_sd": null
+        },
+        "Mge6_false_positives": {
+          "mean": 0,
+          "sample_sd": null
+        },
+        "Mge6_precision": {
+          "mean": null,
+          "sample_sd": null
+        },
+        "Mge6_recall": {
+          "mean": 0.0,
+          "sample_sd": null
+        },
+        "accuracy": {
+          "mean": 0.8541305424820411,
+          "sample_sd": null
+        },
+        "confusion_matrix_mean": [
+          [
+            129873,
+            2006,
+            0
+          ],
+          [
+            18412,
+            8052,
+            0
+          ],
+          [
+            872,
+            2265,
+            0
+          ]
+        ],
+        "macro_f1_three": {
+          "mean": 0.4464784124762562,
+          "sample_sd": null
+        }
+      }
+    },
+    "SA": {
+      "runs": [
+        {
+          "confusion_matrix": [
+            [
+              100331,
+              30189,
+              1359
+            ],
+            [
+              5916,
+              17618,
+              2930
+            ],
+            [
+              123,
+              1627,
+              1387
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.7390141193955908,
+            "class2_false_positives": 4289,
+            "confusion_matrix": [
+              [
+                100331,
+                30189,
+                1359
+              ],
+              [
+                5916,
+                17618,
+                2930
+              ],
+              [
+                123,
+                1627,
+                1387
+              ]
+            ],
+            "loss": 0.31283181799736715,
+            "macro_f1_three": 0.5404178080788702,
+            "per_class_f1": [
+              0.8422364836788402,
+              0.4642546575667343,
+              0.314762282991036
+            ],
+            "per_class_precision": [
+              0.9432264736297828,
+              0.35639438443176763,
+              0.24436222692036647
+            ],
+            "per_class_recall": [
+              0.760780715656018,
+              0.6657345828295043,
+              0.4421421740516417
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 42
+        },
+        {
+          "confusion_matrix": [
+            [
+              117074,
+              10900,
+              3905
+            ],
+            [
+              11958,
+              11744,
+              2762
+            ],
+            [
+              526,
+              1435,
+              1176
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.8050161010651474,
+            "class2_false_positives": 6667,
+            "confusion_matrix": [
+              [
+                117074,
+                10900,
+                3905
+              ],
+              [
+                11958,
+                11744,
+                2762
+              ],
+              [
+                526,
+                1435,
+                1176
+              ]
+            ],
+            "loss": 0.31129135129946073,
+            "macro_f1_three": 0.5248466923468728,
+            "per_class_f1": [
+              0.8956192122767627,
+              0.46471321449063174,
+              0.21420765027322405
+            ],
+            "per_class_precision": [
+              0.9036416122508838,
+              0.48772789567673075,
+              0.14994262399591993
+            ],
+            "per_class_recall": [
+              0.887738002259647,
+              0.4437726723095526,
+              0.3748804590372968
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 101
+        },
+        {
+          "confusion_matrix": [
+            [
+              103820,
+              24374,
+              3685
+            ],
+            [
+              8368,
+              12290,
+              5806
+            ],
+            [
+              238,
+              1290,
+              1609
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.7290004954173892,
+            "class2_false_positives": 9491,
+            "confusion_matrix": [
+              [
+                103820,
+                24374,
+                3685
+              ],
+              [
+                8368,
+                12290,
+                5806
+              ],
+              [
+                238,
+                1290,
+                1609
+              ]
+            ],
+            "loss": 0.31716302848553224,
+            "macro_f1_three": 0.4858407794966452,
+            "per_class_f1": [
+              0.8499212050510632,
+              0.38157036853053494,
+              0.22603076490833743
+            ],
+            "per_class_precision": [
+              0.9234518705637486,
+              0.32381303683406226,
+              0.14495495495495495
+            ],
+            "per_class_recall": [
+              0.7872367852349502,
+              0.46440447400241835,
+              0.5129104239719477
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 202
+        },
+        {
+          "confusion_matrix": [
+            [
+              96762,
+              31057,
+              4060
+            ],
+            [
+              5142,
+              18389,
+              2933
+            ],
+            [
+              124,
+              1572,
+              1441
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.7220213029477335,
+            "class2_false_positives": 6993,
+            "confusion_matrix": [
+              [
+                96762,
+                31057,
+                4060
+              ],
+              [
+                5142,
+                18389,
+                2933
+              ],
+              [
+                124,
+                1572,
+                1441
+              ]
+            ],
+            "loss": 0.32187763745164055,
+            "macro_f1_three": 0.5170301660456492,
+            "per_class_f1": [
+              0.8273544613885006,
+              0.47466508350326525,
+              0.24907095324518191
+            ],
+            "per_class_precision": [
+              0.9483867173717019,
+              0.3604414128346858,
+              0.17085605880958027
+            ],
+            "per_class_recall": [
+              0.7337180294057432,
+              0.6948685006045949,
+              0.45935607268090534
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 303
+        },
+        {
+          "confusion_matrix": [
+            [
+              105266,
+              25264,
+              1349
+            ],
+            [
+              9566,
+              15195,
+              1703
+            ],
+            [
+              346,
+              1580,
+              1211
+            ]
+          ],
+          "metrics": {
+            "M7_discrimination_not_evaluated": true,
+            "accuracy": 0.7534803071587812,
+            "class2_false_positives": 3052,
+            "confusion_matrix": [
+              [
+                105266,
+                25264,
+                1349
+              ],
+              [
+                9566,
+                15195,
+                1703
+              ],
+              [
+                346,
+                1580,
+                1211
+              ]
+            ],
+            "loss": 0.30098169863977026,
+            "macro_f1_three": 0.54102904211887,
+            "per_class_f1": [
+              0.8521596230829322,
+              0.4436302059763806,
+              0.3272972972972973
+            ],
+            "per_class_precision": [
+              0.9139418986264738,
+              0.3614500820666524,
+              0.28407224958949095
+            ],
+            "per_class_recall": [
+              0.798201381569469,
+              0.5741762394195888,
+              0.3860376155562639
+            ],
+            "support": [
+              131879,
+              26464,
+              3137
+            ],
+            "target_classes": [
+              "M<5",
+              "5<=M<6",
+              "M>=6"
+            ],
+            "unit": "overlapping region-day forecast windows; not independent physical events"
+          },
+          "seed": 404
+        }
+      ],
+      "summary": {
+        "Mge6_f1": {
+          "mean": 0.26627378974301535,
+          "sample_sd": 0.05172360187185899
+        },
+        "Mge6_false_positives": {
+          "mean": 6098.4,
+          "sample_sd": 2509.3739856785
+        },
+        "Mge6_precision": {
+          "mean": 0.1988376228540625,
+          "sample_sd": 0.06207749574072777
+        },
+        "Mge6_recall": {
+          "mean": 0.4350653490596111,
+          "sample_sd": 0.05640460095061957
+        },
+        "accuracy": {
+          "mean": 0.7497064651969284,
+          "sample_sd": 0.03310184796593251
+        },
+        "confusion_matrix_mean": [
+          [
+            104650.6,
+            24356.8,
+            2871.6
+          ],
+          [
+            8190.0,
+            15047.2,
+            3226.8
+          ],
+          [
+            271.4,
+            1500.8,
+            1364.8
+          ]
+        ],
+        "macro_f1_three": {
+          "mean": 0.5218328976173815,
+          "sample_sd": 0.022591329180806495
+        }
+      }
+    }
+  },
+  "neural_runs": 25,
+  "task": "three classes: M<5 (including empty future window), 5<=M<6, and M>=6",
+  "test_region_days": 161480,
+  "test_support": [
+    131879,
+    26464,
+    3137
+  ]
+}

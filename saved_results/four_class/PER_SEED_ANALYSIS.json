@@ -1,0 +1,7562 @@
+[
+  {
+    "model": "E0",
+    "seed": 42,
+    "macro4": 0.4019486278450618,
+    "macro3": 0.5359315037934157,
+    "accuracy": 0.8310688630170919,
+    "C2_precision": 0.2020822210357715,
+    "C2_recall": 0.2413133567102327,
+    "C2_f1": 0.21996222577364521,
+    "C2_TP": 757,
+    "C2_FP": 2989,
+    "C3_predictions": 0,
+    "confusion_matrix": [
+      [
+        122016,
+        8083,
+        1780,
+        0
+      ],
+      [
+        13827,
+        11428,
+        1209,
+        0
+      ],
+      [
+        562,
+        1818,
+        757,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.020391769273475115,
+        "average_precision": 0.21841123996530915,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.03337148042054779,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 146444,
+            "probability_sum": 677.5586233974112,
+            "positive_count": 959
+          },
+          {
+            "bin": 1,
+            "count": 3349,
+            "probability_sum": 442.4496539309621,
+            "positive_count": 343
+          },
+          {
+            "bin": 2,
+            "count": 3129,
+            "probability_sum": 755.0520612895489,
+            "positive_count": 321
+          },
+          {
+            "bin": 3,
+            "count": 4487,
+            "probability_sum": 1593.3135269284248,
+            "positive_count": 604
+          },
+          {
+            "bin": 4,
+            "count": 2919,
+            "probability_sum": 1321.1039178967476,
+            "positive_count": 454
+          },
+          {
+            "bin": 5,
+            "count": 1152,
+            "probability_sum": 599.3488748669624,
+            "positive_count": 456
+          },
+          {
+            "bin": 6,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 7,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.11067991379537781,
+        "average_precision": 0.6425896645100698,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.20792272352107308,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 87466,
+            "probability_sum": 885.6539478833911,
+            "positive_count": 3468
+          },
+          {
+            "bin": 1,
+            "count": 17662,
+            "probability_sum": 2488.6699063256383,
+            "positive_count": 3256
+          },
+          {
+            "bin": 2,
+            "count": 7495,
+            "probability_sum": 1881.4727491885424,
+            "positive_count": 2331
+          },
+          {
+            "bin": 3,
+            "count": 9471,
+            "probability_sum": 3338.332747131586,
+            "positive_count": 2584
+          },
+          {
+            "bin": 4,
+            "count": 11298,
+            "probability_sum": 5013.932195156813,
+            "positive_count": 1444
+          },
+          {
+            "bin": 5,
+            "count": 10852,
+            "probability_sum": 5923.872760772705,
+            "positive_count": 4055
+          },
+          {
+            "bin": 6,
+            "count": 5459,
+            "probability_sum": 3536.106363594532,
+            "positive_count": 2736
+          },
+          {
+            "bin": 7,
+            "count": 2939,
+            "probability_sum": 2189.628032565117,
+            "positive_count": 2059
+          },
+          {
+            "bin": 8,
+            "count": 1788,
+            "probability_sum": 1499.0224696397781,
+            "positive_count": 1332
+          },
+          {
+            "bin": 9,
+            "count": 7050,
+            "probability_sum": 6818.670221924782,
+            "positive_count": 6336
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.02221252868138955,
+        "average_precision": 0.19705110858937241,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.038859559268455815,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 145269,
+            "probability_sum": 769.4511519445124,
+            "positive_count": 908
+          },
+          {
+            "bin": 1,
+            "count": 4338,
+            "probability_sum": 561.8520924672484,
+            "positive_count": 391
+          },
+          {
+            "bin": 2,
+            "count": 908,
+            "probability_sum": 243.5009279102087,
+            "positive_count": 0
+          },
+          {
+            "bin": 3,
+            "count": 4172,
+            "probability_sum": 1435.0074926316738,
+            "positive_count": 441
+          },
+          {
+            "bin": 4,
+            "count": 4298,
+            "probability_sum": 1954.1182033717632,
+            "positive_count": 703
+          },
+          {
+            "bin": 5,
+            "count": 2495,
+            "probability_sum": 1311.1117623448372,
+            "positive_count": 694
+          },
+          {
+            "bin": 6,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 7,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E0",
+    "seed": 101,
+    "macro4": 0.3837708590090614,
+    "macro3": 0.5116944786787485,
+    "accuracy": 0.8258050532573693,
+    "C2_precision": 0.18337950138504155,
+    "C2_recall": 0.2110296461587504,
+    "C2_f1": 0.19623536386542167,
+    "C2_TP": 662,
+    "C2_FP": 2948,
+    "C3_predictions": 159,
+    "confusion_matrix": [
+      [
+        122827,
+        7941,
+        1038,
+        73
+      ],
+      [
+        14691,
+        9862,
+        1910,
+        1
+      ],
+      [
+        727,
+        1663,
+        662,
+        85
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.021225364078360624,
+        "average_precision": 0.15255843028820973,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.03283606047002087,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 147244,
+            "probability_sum": 587.622795153932,
+            "positive_count": 1191
+          },
+          {
+            "bin": 1,
+            "count": 3630,
+            "probability_sum": 542.9434690251946,
+            "positive_count": 116
+          },
+          {
+            "bin": 2,
+            "count": 2799,
+            "probability_sum": 698.3807833641768,
+            "positive_count": 269
+          },
+          {
+            "bin": 3,
+            "count": 3545,
+            "probability_sum": 1233.2189670205116,
+            "positive_count": 664
+          },
+          {
+            "bin": 4,
+            "count": 1744,
+            "probability_sum": 776.3265246748924,
+            "positive_count": 350
+          },
+          {
+            "bin": 5,
+            "count": 1631,
+            "probability_sum": 898.5789484977722,
+            "positive_count": 469
+          },
+          {
+            "bin": 6,
+            "count": 864,
+            "probability_sum": 548.9562746882439,
+            "positive_count": 78
+          },
+          {
+            "bin": 7,
+            "count": 23,
+            "probability_sum": 16.339282274246216,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.1071921327043048,
+        "average_precision": 0.6482903244401478,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.19246204369699224,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 96012,
+            "probability_sum": 1114.8117734325592,
+            "positive_count": 4243
+          },
+          {
+            "bin": 1,
+            "count": 11744,
+            "probability_sum": 1746.4957905709743,
+            "positive_count": 3029
+          },
+          {
+            "bin": 2,
+            "count": 9392,
+            "probability_sum": 2403.0391337275505,
+            "positive_count": 2649
+          },
+          {
+            "bin": 3,
+            "count": 10923,
+            "probability_sum": 3729.0408944785595,
+            "positive_count": 2218
+          },
+          {
+            "bin": 4,
+            "count": 7431,
+            "probability_sum": 3371.636583596468,
+            "positive_count": 1959
+          },
+          {
+            "bin": 5,
+            "count": 9781,
+            "probability_sum": 5338.053536236286,
+            "positive_count": 3259
+          },
+          {
+            "bin": 6,
+            "count": 4511,
+            "probability_sum": 2933.408070743084,
+            "positive_count": 2537
+          },
+          {
+            "bin": 7,
+            "count": 3605,
+            "probability_sum": 2699.0752876996994,
+            "positive_count": 2459
+          },
+          {
+            "bin": 8,
+            "count": 1033,
+            "probability_sum": 871.8021020293236,
+            "positive_count": 874
+          },
+          {
+            "bin": 9,
+            "count": 7048,
+            "probability_sum": 6871.407643675804,
+            "positive_count": 6374
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.023446097857249673,
+        "average_precision": 0.15417325103278548,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.039408763178688,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 145573,
+            "probability_sum": 653.549105330761,
+            "positive_count": 1110
+          },
+          {
+            "bin": 1,
+            "count": 4176,
+            "probability_sum": 573.3530234992504,
+            "positive_count": 176
+          },
+          {
+            "bin": 2,
+            "count": 1615,
+            "probability_sum": 407.9657541811466,
+            "positive_count": 62
+          },
+          {
+            "bin": 3,
+            "count": 3529,
+            "probability_sum": 1251.5127936899662,
+            "positive_count": 385
+          },
+          {
+            "bin": 4,
+            "count": 2447,
+            "probability_sum": 1092.8178209662437,
+            "positive_count": 507
+          },
+          {
+            "bin": 5,
+            "count": 2893,
+            "probability_sum": 1592.7850343585014,
+            "positive_count": 681
+          },
+          {
+            "bin": 6,
+            "count": 1206,
+            "probability_sum": 762.6157495379448,
+            "positive_count": 216
+          },
+          {
+            "bin": 7,
+            "count": 41,
+            "probability_sum": 29.127796530723572,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E0",
+    "seed": 202,
+    "macro4": 0.3667142753880889,
+    "macro3": 0.4889523671841185,
+    "accuracy": 0.8276690611840476,
+    "C2_precision": 0.08352272727272728,
+    "C2_recall": 0.0468600573796621,
+    "C2_f1": 0.06003675719828466,
+    "C2_TP": 147,
+    "C2_FP": 1613,
+    "C3_predictions": 0,
+    "confusion_matrix": [
+      [
+        120491,
+        10043,
+        1345,
+        0
+      ],
+      [
+        13182,
+        13014,
+        268,
+        0
+      ],
+      [
+        599,
+        2391,
+        147,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.020042275418757003,
+        "average_precision": 0.12612429126937058,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.029445994375681208,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 145599,
+            "probability_sum": 580.6850545047569,
+            "positive_count": 1200
+          },
+          {
+            "bin": 1,
+            "count": 5284,
+            "probability_sum": 841.5921723097563,
+            "positive_count": 181
+          },
+          {
+            "bin": 2,
+            "count": 5099,
+            "probability_sum": 1223.0879812687635,
+            "positive_count": 790
+          },
+          {
+            "bin": 3,
+            "count": 3665,
+            "probability_sum": 1284.265162140131,
+            "positive_count": 905
+          },
+          {
+            "bin": 4,
+            "count": 1539,
+            "probability_sum": 668.4132451117039,
+            "positive_count": 61
+          },
+          {
+            "bin": 5,
+            "count": 290,
+            "probability_sum": 154.46695357561111,
+            "positive_count": 0
+          },
+          {
+            "bin": 6,
+            "count": 4,
+            "probability_sum": 2.428602874279022,
+            "positive_count": 0
+          },
+          {
+            "bin": 7,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.11091349665813198,
+        "average_precision": 0.649718168692666,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.20628120635552566,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 89135,
+            "probability_sum": 660.9142463604715,
+            "positive_count": 3602
+          },
+          {
+            "bin": 1,
+            "count": 16002,
+            "probability_sum": 2246.898736588657,
+            "positive_count": 3282
+          },
+          {
+            "bin": 2,
+            "count": 7079,
+            "probability_sum": 1757.368735447526,
+            "positive_count": 1888
+          },
+          {
+            "bin": 3,
+            "count": 10690,
+            "probability_sum": 3803.398696452379,
+            "positive_count": 2293
+          },
+          {
+            "bin": 4,
+            "count": 9635,
+            "probability_sum": 4262.281330823898,
+            "positive_count": 2186
+          },
+          {
+            "bin": 5,
+            "count": 9243,
+            "probability_sum": 5123.618737280369,
+            "positive_count": 2663
+          },
+          {
+            "bin": 6,
+            "count": 8534,
+            "probability_sum": 5503.341655313969,
+            "positive_count": 4246
+          },
+          {
+            "bin": 7,
+            "count": 3523,
+            "probability_sum": 2619.673853158951,
+            "positive_count": 2603
+          },
+          {
+            "bin": 8,
+            "count": 833,
+            "probability_sum": 705.3062314391136,
+            "positive_count": 716
+          },
+          {
+            "bin": 9,
+            "count": 6806,
+            "probability_sum": 6627.4869794249535,
+            "positive_count": 6122
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.02270664415362158,
+        "average_precision": 0.11960225938411094,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.03735911686516506,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 142932,
+            "probability_sum": 570.2294054665334,
+            "positive_count": 1193
+          },
+          {
+            "bin": 1,
+            "count": 5409,
+            "probability_sum": 772.761777587235,
+            "positive_count": 122
+          },
+          {
+            "bin": 2,
+            "count": 4531,
+            "probability_sum": 1078.741282388568,
+            "positive_count": 467
+          },
+          {
+            "bin": 3,
+            "count": 3755,
+            "probability_sum": 1310.0863564312458,
+            "positive_count": 771
+          },
+          {
+            "bin": 4,
+            "count": 3395,
+            "probability_sum": 1525.2816109359264,
+            "positive_count": 389
+          },
+          {
+            "bin": 5,
+            "count": 1452,
+            "probability_sum": 772.002073764801,
+            "positive_count": 195
+          },
+          {
+            "bin": 6,
+            "count": 6,
+            "probability_sum": 3.6476848125457764,
+            "positive_count": 0
+          },
+          {
+            "bin": 7,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E0",
+    "seed": 303,
+    "macro4": 0.3676094483236465,
+    "macro3": 0.4901459310981953,
+    "accuracy": 0.8186400792667823,
+    "C2_precision": 0.0968489341983318,
+    "C2_recall": 0.06662416321326108,
+    "C2_f1": 0.0789423984891407,
+    "C2_TP": 209,
+    "C2_FP": 1949,
+    "C3_predictions": 0,
+    "confusion_matrix": [
+      [
+        118827,
+        11408,
+        1644,
+        0
+      ],
+      [
+        13001,
+        13158,
+        305,
+        0
+      ],
+      [
+        452,
+        2476,
+        209,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.020575606903446567,
+        "average_precision": 0.14479256158383147,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.034065496379588354,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 141380,
+            "probability_sum": 460.140347898286,
+            "positive_count": 801
+          },
+          {
+            "bin": 1,
+            "count": 8611,
+            "probability_sum": 1203.7325893491507,
+            "positive_count": 516
+          },
+          {
+            "bin": 2,
+            "count": 4354,
+            "probability_sum": 1038.0213142037392,
+            "positive_count": 710
+          },
+          {
+            "bin": 3,
+            "count": 4234,
+            "probability_sum": 1523.3306116759777,
+            "positive_count": 635
+          },
+          {
+            "bin": 4,
+            "count": 2746,
+            "probability_sum": 1194.3875671327114,
+            "positive_count": 438
+          },
+          {
+            "bin": 5,
+            "count": 155,
+            "probability_sum": 81.28392511606216,
+            "positive_count": 37
+          },
+          {
+            "bin": 6,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 7,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.11300246548092925,
+        "average_precision": 0.6409923648740565,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.22637129157848715,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 79040,
+            "probability_sum": 272.2852719109205,
+            "positive_count": 2254
+          },
+          {
+            "bin": 1,
+            "count": 20681,
+            "probability_sum": 3064.7890504151583,
+            "positive_count": 3560
+          },
+          {
+            "bin": 2,
+            "count": 9154,
+            "probability_sum": 2234.1051342487335,
+            "positive_count": 2285
+          },
+          {
+            "bin": 3,
+            "count": 12640,
+            "probability_sum": 4488.176625877619,
+            "positive_count": 2166
+          },
+          {
+            "bin": 4,
+            "count": 8042,
+            "probability_sum": 3624.3498917222023,
+            "positive_count": 2398
+          },
+          {
+            "bin": 5,
+            "count": 10017,
+            "probability_sum": 5531.910335123539,
+            "positive_count": 2530
+          },
+          {
+            "bin": 6,
+            "count": 8995,
+            "probability_sum": 5871.083720505238,
+            "positive_count": 4329
+          },
+          {
+            "bin": 7,
+            "count": 3493,
+            "probability_sum": 2608.210016608238,
+            "positive_count": 1918
+          },
+          {
+            "bin": 8,
+            "count": 2186,
+            "probability_sum": 1813.2376419901848,
+            "positive_count": 1623
+          },
+          {
+            "bin": 9,
+            "count": 7232,
+            "probability_sum": 7046.288475692272,
+            "positive_count": 6538
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.02284974735317554,
+        "average_precision": 0.12889751987651454,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.041410794572222714,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 137491,
+            "probability_sum": 269.1416506644255,
+            "positive_count": 782
+          },
+          {
+            "bin": 1,
+            "count": 9697,
+            "probability_sum": 1360.507699109614,
+            "positive_count": 532
+          },
+          {
+            "bin": 2,
+            "count": 5516,
+            "probability_sum": 1375.0387118905783,
+            "positive_count": 346
+          },
+          {
+            "bin": 3,
+            "count": 3110,
+            "probability_sum": 1127.2658056914806,
+            "positive_count": 578
+          },
+          {
+            "bin": 4,
+            "count": 5016,
+            "probability_sum": 2217.5350089371204,
+            "positive_count": 799
+          },
+          {
+            "bin": 5,
+            "count": 648,
+            "probability_sum": 336.31917703151703,
+            "positive_count": 100
+          },
+          {
+            "bin": 6,
+            "count": 2,
+            "probability_sum": 1.2070541977882385,
+            "positive_count": 0
+          },
+          {
+            "bin": 7,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E0",
+    "seed": 404,
+    "macro4": 0.39228535040595514,
+    "macro3": 0.5230471338746069,
+    "accuracy": 0.8416707951449096,
+    "C2_precision": 0.3922413793103448,
+    "C2_recall": 0.2610774625438317,
+    "C2_f1": 0.31349282296650716,
+    "C2_TP": 819,
+    "C2_FP": 1269,
+    "C3_predictions": 0,
+    "confusion_matrix": [
+      [
+        128850,
+        2956,
+        73,
+        0
+      ],
+      [
+        19024,
+        6244,
+        1196,
+        0
+      ],
+      [
+        1014,
+        1304,
+        819,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.018085334212925266,
+        "average_precision": 0.2705465504594041,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.03903756349222364,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 143915,
+            "probability_sum": 1948.0887526528677,
+            "positive_count": 681
+          },
+          {
+            "bin": 1,
+            "count": 7962,
+            "probability_sum": 1159.172515809536,
+            "positive_count": 597
+          },
+          {
+            "bin": 2,
+            "count": 4682,
+            "probability_sum": 1157.8959310799837,
+            "positive_count": 707
+          },
+          {
+            "bin": 3,
+            "count": 1811,
+            "probability_sum": 606.455206900835,
+            "positive_count": 59
+          },
+          {
+            "bin": 4,
+            "count": 2809,
+            "probability_sum": 1278.2943371534348,
+            "positive_count": 907
+          },
+          {
+            "bin": 5,
+            "count": 301,
+            "probability_sum": 153.87900912761688,
+            "positive_count": 186
+          },
+          {
+            "bin": 6,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 7,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.10672659701502224,
+        "average_precision": 0.6184110733012655,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.1781853319057094,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 88240,
+            "probability_sum": 3522.9205448431894,
+            "positive_count": 4773
+          },
+          {
+            "bin": 1,
+            "count": 22884,
+            "probability_sum": 3250.789967633784,
+            "positive_count": 3597
+          },
+          {
+            "bin": 2,
+            "count": 18676,
+            "probability_sum": 4579.531243443489,
+            "positive_count": 4663
+          },
+          {
+            "bin": 3,
+            "count": 10533,
+            "probability_sum": 3617.716934323311,
+            "positive_count": 3418
+          },
+          {
+            "bin": 4,
+            "count": 5099,
+            "probability_sum": 2267.615480840206,
+            "positive_count": 2056
+          },
+          {
+            "bin": 5,
+            "count": 4054,
+            "probability_sum": 2220.4991867542267,
+            "positive_count": 1878
+          },
+          {
+            "bin": 6,
+            "count": 3462,
+            "probability_sum": 2251.4765236377716,
+            "positive_count": 1811
+          },
+          {
+            "bin": 7,
+            "count": 3607,
+            "probability_sum": 2711.2968752384186,
+            "positive_count": 2613
+          },
+          {
+            "bin": 8,
+            "count": 2307,
+            "probability_sum": 1938.0969136953354,
+            "positive_count": 2174
+          },
+          {
+            "bin": 9,
+            "count": 2618,
+            "probability_sum": 2413.4237257242203,
+            "positive_count": 2618
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.018434052676254264,
+        "average_precision": 0.26775263350569245,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.04131524204445406,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 143181,
+            "probability_sum": 2062.9120967414783,
+            "positive_count": 665
+          },
+          {
+            "bin": 1,
+            "count": 8049,
+            "probability_sum": 1166.6113634705544,
+            "positive_count": 545
+          },
+          {
+            "bin": 2,
+            "count": 4835,
+            "probability_sum": 1195.3338774442673,
+            "positive_count": 746
+          },
+          {
+            "bin": 3,
+            "count": 2190,
+            "probability_sum": 735.0190086960793,
+            "positive_count": 85
+          },
+          {
+            "bin": 4,
+            "count": 2691,
+            "probability_sum": 1237.4254635870457,
+            "positive_count": 827
+          },
+          {
+            "bin": 5,
+            "count": 534,
+            "probability_sum": 274.28347539901733,
+            "positive_count": 269
+          },
+          {
+            "bin": 6,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 7,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E1",
+    "seed": 42,
+    "macro4": 0.3916554592182783,
+    "macro3": 0.5222072789577045,
+    "accuracy": 0.8392556353728016,
+    "C2_precision": 0.22104085058757694,
+    "C2_recall": 0.125916480714058,
+    "C2_f1": 0.16043866774979693,
+    "C2_TP": 395,
+    "C2_FP": 1392,
+    "C3_predictions": 0,
+    "confusion_matrix": [
+      [
+        123131,
+        8267,
+        481,
+        0
+      ],
+      [
+        13556,
+        11997,
+        911,
+        0
+      ],
+      [
+        645,
+        2097,
+        395,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.0181495938849598,
+        "average_precision": 0.18901205944608432,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.02655922464554678,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 149402,
+            "probability_sum": 884.4228107107137,
+            "positive_count": 1297
+          },
+          {
+            "bin": 1,
+            "count": 3764,
+            "probability_sum": 574.2290654331446,
+            "positive_count": 96
+          },
+          {
+            "bin": 2,
+            "count": 3604,
+            "probability_sum": 899.96226516366,
+            "positive_count": 682
+          },
+          {
+            "bin": 3,
+            "count": 2433,
+            "probability_sum": 845.1880229711533,
+            "positive_count": 405
+          },
+          {
+            "bin": 4,
+            "count": 1618,
+            "probability_sum": 728.2233051657677,
+            "positive_count": 466
+          },
+          {
+            "bin": 5,
+            "count": 595,
+            "probability_sum": 316.34249180555344,
+            "positive_count": 191
+          },
+          {
+            "bin": 6,
+            "count": 64,
+            "probability_sum": 40.415634512901306,
+            "positive_count": 0
+          },
+          {
+            "bin": 7,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.10615062556563777,
+        "average_precision": 0.6490640644672425,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.20227873264483578,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 88373,
+            "probability_sum": 1297.5898438735603,
+            "positive_count": 3675
+          },
+          {
+            "bin": 1,
+            "count": 16160,
+            "probability_sum": 2320.433147802949,
+            "positive_count": 2771
+          },
+          {
+            "bin": 2,
+            "count": 10806,
+            "probability_sum": 2706.0516574829817,
+            "positive_count": 3413
+          },
+          {
+            "bin": 3,
+            "count": 13539,
+            "probability_sum": 4701.145046085119,
+            "positive_count": 2405
+          },
+          {
+            "bin": 4,
+            "count": 6546,
+            "probability_sum": 2904.5835662186146,
+            "positive_count": 1326
+          },
+          {
+            "bin": 5,
+            "count": 8995,
+            "probability_sum": 4970.176860511303,
+            "positive_count": 3355
+          },
+          {
+            "bin": 6,
+            "count": 5123,
+            "probability_sum": 3298.0564551353455,
+            "positive_count": 2641
+          },
+          {
+            "bin": 7,
+            "count": 4018,
+            "probability_sum": 3013.714446544647,
+            "positive_count": 2820
+          },
+          {
+            "bin": 8,
+            "count": 1375,
+            "probability_sum": 1159.1228390932083,
+            "positive_count": 1316
+          },
+          {
+            "bin": 9,
+            "count": 6545,
+            "probability_sum": 6293.095884740353,
+            "positive_count": 5879
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.01887237380638878,
+        "average_precision": 0.18673910022282947,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.0306444380494512,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 149120,
+            "probability_sum": 1093.4257493442974,
+            "positive_count": 1295
+          },
+          {
+            "bin": 1,
+            "count": 2929,
+            "probability_sum": 472.762001760304,
+            "positive_count": 13
+          },
+          {
+            "bin": 2,
+            "count": 3332,
+            "probability_sum": 824.7798502296209,
+            "positive_count": 445
+          },
+          {
+            "bin": 3,
+            "count": 2494,
+            "probability_sum": 870.860282689333,
+            "positive_count": 403
+          },
+          {
+            "bin": 4,
+            "count": 2787,
+            "probability_sum": 1245.785228550434,
+            "positive_count": 769
+          },
+          {
+            "bin": 5,
+            "count": 752,
+            "probability_sum": 399.0673178434372,
+            "positive_count": 212
+          },
+          {
+            "bin": 6,
+            "count": 66,
+            "probability_sum": 41.78342580795288,
+            "positive_count": 0
+          },
+          {
+            "bin": 7,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E1",
+    "seed": 101,
+    "macro4": 0.38437022529454934,
+    "macro3": 0.5124936337260658,
+    "accuracy": 0.8363202873420857,
+    "C2_precision": 0.270509977827051,
+    "C2_recall": 0.11667197959834237,
+    "C2_f1": 0.16302895322939867,
+    "C2_TP": 366,
+    "C2_FP": 987,
+    "C3_predictions": 28,
+    "confusion_matrix": [
+      [
+        123771,
+        7861,
+        236,
+        11
+      ],
+      [
+        14800,
+        10912,
+        751,
+        1
+      ],
+      [
+        707,
+        2048,
+        366,
+        16
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.018334535692630383,
+        "average_precision": 0.19301840096606537,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.02700843192565252,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 148666,
+            "probability_sum": 847.5200705606997,
+            "positive_count": 1258
+          },
+          {
+            "bin": 1,
+            "count": 4603,
+            "probability_sum": 659.128585986793,
+            "positive_count": 262
+          },
+          {
+            "bin": 2,
+            "count": 3171,
+            "probability_sum": 798.2915707230568,
+            "positive_count": 488
+          },
+          {
+            "bin": 3,
+            "count": 3028,
+            "probability_sum": 1044.4555346667767,
+            "positive_count": 490
+          },
+          {
+            "bin": 4,
+            "count": 1045,
+            "probability_sum": 465.93702787160873,
+            "positive_count": 337
+          },
+          {
+            "bin": 5,
+            "count": 728,
+            "probability_sum": 395.09032291173935,
+            "positive_count": 219
+          },
+          {
+            "bin": 6,
+            "count": 232,
+            "probability_sum": 145.93554705381393,
+            "positive_count": 83
+          },
+          {
+            "bin": 7,
+            "count": 7,
+            "probability_sum": 4.962927579879761,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.10582341278194818,
+        "average_precision": 0.6449628291589546,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.19871228645187836,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 90768,
+            "probability_sum": 1207.1727748038356,
+            "positive_count": 3283
+          },
+          {
+            "bin": 1,
+            "count": 12938,
+            "probability_sum": 1795.2216997668147,
+            "positive_count": 2895
+          },
+          {
+            "bin": 2,
+            "count": 10870,
+            "probability_sum": 2720.2338147759438,
+            "positive_count": 3014
+          },
+          {
+            "bin": 3,
+            "count": 14086,
+            "probability_sum": 4948.662675559521,
+            "positive_count": 2709
+          },
+          {
+            "bin": 4,
+            "count": 8201,
+            "probability_sum": 3709.9335905611515,
+            "positive_count": 2854
+          },
+          {
+            "bin": 5,
+            "count": 8072,
+            "probability_sum": 4418.698958337307,
+            "positive_count": 2593
+          },
+          {
+            "bin": 6,
+            "count": 6143,
+            "probability_sum": 4007.5975167155266,
+            "positive_count": 3595
+          },
+          {
+            "bin": 7,
+            "count": 3106,
+            "probability_sum": 2267.651166677475,
+            "positive_count": 2039
+          },
+          {
+            "bin": 8,
+            "count": 784,
+            "probability_sum": 671.7915214896202,
+            "positive_count": 767
+          },
+          {
+            "bin": 9,
+            "count": 6512,
+            "probability_sum": 6341.096297562122,
+            "positive_count": 5852
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.019243509328034536,
+        "average_precision": 0.18817161344238076,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.03133108709036702,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 147876,
+            "probability_sum": 974.9362965325172,
+            "positive_count": 1228
+          },
+          {
+            "bin": 1,
+            "count": 3874,
+            "probability_sum": 532.5277973115444,
+            "positive_count": 100
+          },
+          {
+            "bin": 2,
+            "count": 2962,
+            "probability_sum": 753.5465605705976,
+            "positive_count": 382
+          },
+          {
+            "bin": 3,
+            "count": 3605,
+            "probability_sum": 1256.1006813943386,
+            "positive_count": 601
+          },
+          {
+            "bin": 4,
+            "count": 1971,
+            "probability_sum": 875.3676418066025,
+            "positive_count": 481
+          },
+          {
+            "bin": 5,
+            "count": 937,
+            "probability_sum": 505.76885867118835,
+            "positive_count": 261
+          },
+          {
+            "bin": 6,
+            "count": 248,
+            "probability_sum": 156.1308121085167,
+            "positive_count": 84
+          },
+          {
+            "bin": 7,
+            "count": 7,
+            "probability_sum": 4.96529495716095,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E1",
+    "seed": 202,
+    "macro4": 0.37673754942204457,
+    "macro3": 0.5023167325627261,
+    "accuracy": 0.8278981917265296,
+    "C2_precision": 0.1837144003208985,
+    "C2_recall": 0.14599936244819892,
+    "C2_f1": 0.16269982238010658,
+    "C2_TP": 458,
+    "C2_FP": 2035,
+    "C3_predictions": 27,
+    "confusion_matrix": [
+      [
+        123105,
+        7924,
+        828,
+        22
+      ],
+      [
+        15126,
+        10126,
+        1207,
+        5
+      ],
+      [
+        616,
+        2063,
+        458,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.019034589657950417,
+        "average_precision": 0.17623928891354837,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.02874630126164413,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 147630,
+            "probability_sum": 721.9524964717223,
+            "positive_count": 1104
+          },
+          {
+            "bin": 1,
+            "count": 5289,
+            "probability_sum": 757.152084954083,
+            "positive_count": 317
+          },
+          {
+            "bin": 2,
+            "count": 2969,
+            "probability_sum": 729.0248329788446,
+            "positive_count": 432
+          },
+          {
+            "bin": 3,
+            "count": 2427,
+            "probability_sum": 846.5527121126652,
+            "positive_count": 554
+          },
+          {
+            "bin": 4,
+            "count": 1742,
+            "probability_sum": 777.5893837213516,
+            "positive_count": 402
+          },
+          {
+            "bin": 5,
+            "count": 1068,
+            "probability_sum": 578.8611730337143,
+            "positive_count": 258
+          },
+          {
+            "bin": 6,
+            "count": 316,
+            "probability_sum": 202.46733742952347,
+            "positive_count": 66
+          },
+          {
+            "bin": 7,
+            "count": 39,
+            "probability_sum": 28.352707028388977,
+            "positive_count": 4
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.10655176566463519,
+        "average_precision": 0.6431184575087043,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.19463062109629253,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 93600,
+            "probability_sum": 1280.099296589382,
+            "positive_count": 3859
+          },
+          {
+            "bin": 1,
+            "count": 12833,
+            "probability_sum": 1844.3039590269327,
+            "positive_count": 2968
+          },
+          {
+            "bin": 2,
+            "count": 11594,
+            "probability_sum": 2934.6535735726357,
+            "positive_count": 2692
+          },
+          {
+            "bin": 3,
+            "count": 10385,
+            "probability_sum": 3588.997251778841,
+            "positive_count": 1926
+          },
+          {
+            "bin": 4,
+            "count": 8636,
+            "probability_sum": 3874.357444792986,
+            "positive_count": 3482
+          },
+          {
+            "bin": 5,
+            "count": 7191,
+            "probability_sum": 3963.9644926786423,
+            "positive_count": 2211
+          },
+          {
+            "bin": 6,
+            "count": 5405,
+            "probability_sum": 3514.924681544304,
+            "positive_count": 3144
+          },
+          {
+            "bin": 7,
+            "count": 3847,
+            "probability_sum": 2861.5126008987427,
+            "positive_count": 2662
+          },
+          {
+            "bin": 8,
+            "count": 1193,
+            "probability_sum": 1019.6825897693634,
+            "positive_count": 708
+          },
+          {
+            "bin": 9,
+            "count": 6796,
+            "probability_sum": 6546.4568039774895,
+            "positive_count": 5949
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.020865383249937797,
+        "average_precision": 0.1623414461270179,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.034924114513815024,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 145683,
+            "probability_sum": 785.6456642568653,
+            "positive_count": 1096
+          },
+          {
+            "bin": 1,
+            "count": 5391,
+            "probability_sum": 729.0419544354081,
+            "positive_count": 194
+          },
+          {
+            "bin": 2,
+            "count": 2724,
+            "probability_sum": 687.0519027560949,
+            "positive_count": 268
+          },
+          {
+            "bin": 3,
+            "count": 2758,
+            "probability_sum": 964.5144328773022,
+            "positive_count": 503
+          },
+          {
+            "bin": 4,
+            "count": 2660,
+            "probability_sum": 1197.3881302773952,
+            "positive_count": 616
+          },
+          {
+            "bin": 5,
+            "count": 1807,
+            "probability_sum": 981.4720975756645,
+            "positive_count": 389
+          },
+          {
+            "bin": 6,
+            "count": 417,
+            "probability_sum": 265.33671325445175,
+            "positive_count": 67
+          },
+          {
+            "bin": 7,
+            "count": 40,
+            "probability_sum": 29.09511625766754,
+            "positive_count": 4
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E1",
+    "seed": 303,
+    "macro4": 0.3551185222039291,
+    "macro3": 0.47349136293857214,
+    "accuracy": 0.8253901411939559,
+    "C2_precision": 0.15447154471544716,
+    "C2_recall": 0.012113484220592923,
+    "C2_f1": 0.022465267514040793,
+    "C2_TP": 38,
+    "C2_FP": 208,
+    "C3_predictions": 0,
+    "confusion_matrix": [
+      [
+        119817,
+        12022,
+        40,
+        0
+      ],
+      [
+        12867,
+        13429,
+        168,
+        0
+      ],
+      [
+        723,
+        2376,
+        38,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.01757407105331384,
+        "average_precision": 0.16880794772501845,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.02308172302226099,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 149465,
+            "probability_sum": 932.1126744286598,
+            "positive_count": 1275
+          },
+          {
+            "bin": 1,
+            "count": 4890,
+            "probability_sum": 718.9627569243312,
+            "positive_count": 346
+          },
+          {
+            "bin": 2,
+            "count": 4539,
+            "probability_sum": 1100.9373832643032,
+            "positive_count": 946
+          },
+          {
+            "bin": 3,
+            "count": 1800,
+            "probability_sum": 617.9190954267979,
+            "positive_count": 409
+          },
+          {
+            "bin": 4,
+            "count": 667,
+            "probability_sum": 294.19657149910927,
+            "positive_count": 130
+          },
+          {
+            "bin": 5,
+            "count": 119,
+            "probability_sum": 63.10815209150314,
+            "positive_count": 31
+          },
+          {
+            "bin": 6,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 7,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.10999719148841476,
+        "average_precision": 0.6520723643776503,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.21428572875513135,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 89447,
+            "probability_sum": 1262.2174619098005,
+            "positive_count": 3737
+          },
+          {
+            "bin": 1,
+            "count": 14210,
+            "probability_sum": 1966.2586097717285,
+            "positive_count": 2001
+          },
+          {
+            "bin": 2,
+            "count": 7801,
+            "probability_sum": 1947.8224797993898,
+            "positive_count": 2709
+          },
+          {
+            "bin": 3,
+            "count": 11892,
+            "probability_sum": 4212.053799510002,
+            "positive_count": 3068
+          },
+          {
+            "bin": 4,
+            "count": 8106,
+            "probability_sum": 3578.337017506361,
+            "positive_count": 1614
+          },
+          {
+            "bin": 5,
+            "count": 8980,
+            "probability_sum": 4914.1308653354645,
+            "positive_count": 2681
+          },
+          {
+            "bin": 6,
+            "count": 7024,
+            "probability_sum": 4549.472566366196,
+            "positive_count": 2255
+          },
+          {
+            "bin": 7,
+            "count": 4931,
+            "probability_sum": 3708.2211124300957,
+            "positive_count": 3397
+          },
+          {
+            "bin": 8,
+            "count": 2478,
+            "probability_sum": 2066.0554900169373,
+            "positive_count": 2199
+          },
+          {
+            "bin": 9,
+            "count": 6611,
+            "probability_sum": 6398.2900767326355,
+            "positive_count": 5940
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.018183449868426935,
+        "average_precision": 0.1600499129234234,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.02718449247698065,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 148923,
+            "probability_sum": 1094.263783263027,
+            "positive_count": 1269
+          },
+          {
+            "bin": 1,
+            "count": 3826,
+            "probability_sum": 592.7998801022768,
+            "positive_count": 161
+          },
+          {
+            "bin": 2,
+            "count": 3938,
+            "probability_sum": 960.0624362528324,
+            "positive_count": 653
+          },
+          {
+            "bin": 3,
+            "count": 3928,
+            "probability_sum": 1351.818442583084,
+            "positive_count": 886
+          },
+          {
+            "bin": 4,
+            "count": 744,
+            "probability_sum": 326.5267722904682,
+            "positive_count": 136
+          },
+          {
+            "bin": 5,
+            "count": 121,
+            "probability_sum": 64.28053069114685,
+            "positive_count": 32
+          },
+          {
+            "bin": 6,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 7,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E1",
+    "seed": 404,
+    "macro4": 0.3702861873132557,
+    "macro3": 0.49371491641767423,
+    "accuracy": 0.8178783750309636,
+    "C2_precision": 0.15405405405405406,
+    "C2_recall": 0.07268090532355755,
+    "C2_f1": 0.09876543209876543,
+    "C2_TP": 228,
+    "C2_FP": 1252,
+    "C3_predictions": 24,
+    "confusion_matrix": [
+      [
+        118625,
+        12748,
+        491,
+        15
+      ],
+      [
+        12479,
+        13218,
+        761,
+        6
+      ],
+      [
+        472,
+        2434,
+        228,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.018761620725104407,
+        "average_precision": 0.1543778037581658,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.0258888967083318,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 147613,
+            "probability_sum": 776.0424932094796,
+            "positive_count": 1249
+          },
+          {
+            "bin": 1,
+            "count": 7155,
+            "probability_sum": 1000.6213608235121,
+            "positive_count": 534
+          },
+          {
+            "bin": 2,
+            "count": 2395,
+            "probability_sum": 597.4849550276995,
+            "positive_count": 489
+          },
+          {
+            "bin": 3,
+            "count": 1936,
+            "probability_sum": 677.344173938036,
+            "positive_count": 306
+          },
+          {
+            "bin": 4,
+            "count": 1674,
+            "probability_sum": 744.6992536187172,
+            "positive_count": 452
+          },
+          {
+            "bin": 5,
+            "count": 656,
+            "probability_sum": 351.73839873075485,
+            "positive_count": 107
+          },
+          {
+            "bin": 6,
+            "count": 46,
+            "probability_sum": 28.98192524909973,
+            "positive_count": 0
+          },
+          {
+            "bin": 7,
+            "count": 5,
+            "probability_sum": 3.6264798641204834,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.1121413931538913,
+        "average_precision": 0.6338650342022693,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.22491462943929943,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 82131,
+            "probability_sum": 650.1952432063244,
+            "positive_count": 2161
+          },
+          {
+            "bin": 1,
+            "count": 18133,
+            "probability_sum": 2759.8930693119764,
+            "positive_count": 3065
+          },
+          {
+            "bin": 2,
+            "count": 9217,
+            "probability_sum": 2272.4858310222626,
+            "positive_count": 2526
+          },
+          {
+            "bin": 3,
+            "count": 7596,
+            "probability_sum": 2680.728444516659,
+            "positive_count": 2306
+          },
+          {
+            "bin": 4,
+            "count": 11802,
+            "probability_sum": 5145.3192902207375,
+            "positive_count": 1827
+          },
+          {
+            "bin": 5,
+            "count": 11803,
+            "probability_sum": 6456.064961314201,
+            "positive_count": 3944
+          },
+          {
+            "bin": 6,
+            "count": 8187,
+            "probability_sum": 5290.76475250721,
+            "positive_count": 4087
+          },
+          {
+            "bin": 7,
+            "count": 4423,
+            "probability_sum": 3270.24068325758,
+            "positive_count": 2892
+          },
+          {
+            "bin": 8,
+            "count": 1673,
+            "probability_sum": 1434.6090878844261,
+            "positive_count": 944
+          },
+          {
+            "bin": 9,
+            "count": 6515,
+            "probability_sum": 6358.912998616695,
+            "positive_count": 5849
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.019951612216914216,
+        "average_precision": 0.1476432069401668,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.031273938623491336,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 146156,
+            "probability_sum": 881.7225946170408,
+            "positive_count": 1192
+          },
+          {
+            "bin": 1,
+            "count": 6275,
+            "probability_sum": 877.7204953208566,
+            "positive_count": 319
+          },
+          {
+            "bin": 2,
+            "count": 2859,
+            "probability_sum": 712.4096948355436,
+            "positive_count": 577
+          },
+          {
+            "bin": 3,
+            "count": 2867,
+            "probability_sum": 996.3144663274288,
+            "positive_count": 348
+          },
+          {
+            "bin": 4,
+            "count": 2266,
+            "probability_sum": 1008.2746034860611,
+            "positive_count": 480
+          },
+          {
+            "bin": 5,
+            "count": 979,
+            "probability_sum": 523.735242664814,
+            "positive_count": 221
+          },
+          {
+            "bin": 6,
+            "count": 70,
+            "probability_sum": 43.930941700935364,
+            "positive_count": 0
+          },
+          {
+            "bin": 7,
+            "count": 8,
+            "probability_sum": 6.007569968700409,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E2",
+    "seed": 42,
+    "macro4": 0.4025250817519131,
+    "macro3": 0.5367001090025508,
+    "accuracy": 0.8198786227396582,
+    "C2_precision": 0.3198856416772554,
+    "C2_recall": 0.32100733184571245,
+    "C2_f1": 0.32044550517104214,
+    "C2_TP": 1007,
+    "C2_FP": 2141,
+    "C3_predictions": 0,
+    "confusion_matrix": [
+      [
+        122521,
+        9240,
+        118,
+        0
+      ],
+      [
+        15575,
+        8866,
+        2023,
+        0
+      ],
+      [
+        475,
+        1655,
+        1007,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.0210215875887565,
+        "average_precision": 0.21632314182576975,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.05805405343742072,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 136307,
+            "probability_sum": 3268.7899912823923,
+            "positive_count": 580
+          },
+          {
+            "bin": 1,
+            "count": 11905,
+            "probability_sum": 1685.2440345436335,
+            "positive_count": 684
+          },
+          {
+            "bin": 2,
+            "count": 6354,
+            "probability_sum": 1587.0239359736443,
+            "positive_count": 651
+          },
+          {
+            "bin": 3,
+            "count": 3542,
+            "probability_sum": 1190.7304954528809,
+            "positive_count": 125
+          },
+          {
+            "bin": 4,
+            "count": 2064,
+            "probability_sum": 933.7102366685867,
+            "positive_count": 573
+          },
+          {
+            "bin": 5,
+            "count": 1282,
+            "probability_sum": 693.3248999118805,
+            "positive_count": 524
+          },
+          {
+            "bin": 6,
+            "count": 26,
+            "probability_sum": 15.744955241680145,
+            "positive_count": 0
+          },
+          {
+            "bin": 7,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.12655220001699333,
+        "average_precision": 0.5776459141372448,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.29056844265086695,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 47930,
+            "probability_sum": 2854.0140129942447,
+            "positive_count": 1226
+          },
+          {
+            "bin": 1,
+            "count": 26928,
+            "probability_sum": 3706.068298794329,
+            "positive_count": 1897
+          },
+          {
+            "bin": 2,
+            "count": 26382,
+            "probability_sum": 6532.746775448322,
+            "positive_count": 2796
+          },
+          {
+            "bin": 3,
+            "count": 15134,
+            "probability_sum": 5327.073652595282,
+            "positive_count": 3401
+          },
+          {
+            "bin": 4,
+            "count": 13965,
+            "probability_sum": 6285.593779981136,
+            "positive_count": 4250
+          },
+          {
+            "bin": 5,
+            "count": 9668,
+            "probability_sum": 5292.421466827393,
+            "positive_count": 3279
+          },
+          {
+            "bin": 6,
+            "count": 6000,
+            "probability_sum": 3879.702108800411,
+            "positive_count": 2427
+          },
+          {
+            "bin": 7,
+            "count": 4971,
+            "probability_sum": 3748.923447906971,
+            "positive_count": 3128
+          },
+          {
+            "bin": 8,
+            "count": 6472,
+            "probability_sum": 5503.525515913963,
+            "positive_count": 3511
+          },
+          {
+            "bin": 9,
+            "count": 4030,
+            "probability_sum": 3790.923059999943,
+            "positive_count": 3686
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.028555273539616823,
+        "average_precision": 0.2207515052502528,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.08941740838464958,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 119347,
+            "probability_sum": 3866.7381352360826,
+            "positive_count": 569
+          },
+          {
+            "bin": 1,
+            "count": 21805,
+            "probability_sum": 3044.2705752775073,
+            "positive_count": 106
+          },
+          {
+            "bin": 2,
+            "count": 7842,
+            "probability_sum": 1916.4825822114944,
+            "positive_count": 575
+          },
+          {
+            "bin": 3,
+            "count": 4454,
+            "probability_sum": 1557.0007270872593,
+            "positive_count": 486
+          },
+          {
+            "bin": 4,
+            "count": 4199,
+            "probability_sum": 1890.3312152326107,
+            "positive_count": 296
+          },
+          {
+            "bin": 5,
+            "count": 2771,
+            "probability_sum": 1493.964897453785,
+            "positive_count": 695
+          },
+          {
+            "bin": 6,
+            "count": 1062,
+            "probability_sum": 670.3349734544754,
+            "positive_count": 410
+          },
+          {
+            "bin": 7,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E2",
+    "seed": 101,
+    "macro4": 0.3730888362207422,
+    "macro3": 0.49745178162765624,
+    "accuracy": 0.7667389150359177,
+    "C2_precision": 0.1790193842645382,
+    "C2_recall": 0.5004781638508129,
+    "C2_f1": 0.2637104224405812,
+    "C2_TP": 1570,
+    "C2_FP": 7200,
+    "C3_predictions": 3813,
+    "confusion_matrix": [
+      [
+        113552,
+        14314,
+        2971,
+        1042
+      ],
+      [
+        11053,
+        8691,
+        4229,
+        2491
+      ],
+      [
+        220,
+        1067,
+        1570,
+        280
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.029918551732289862,
+        "average_precision": 0.2031446089843898,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.058310011100870626,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 137581,
+            "probability_sum": 824.252353119921,
+            "positive_count": 596
+          },
+          {
+            "bin": 1,
+            "count": 7569,
+            "probability_sum": 1140.9212883412838,
+            "positive_count": 442
+          },
+          {
+            "bin": 2,
+            "count": 5896,
+            "probability_sum": 1441.105993822217,
+            "positive_count": 402
+          },
+          {
+            "bin": 3,
+            "count": 1973,
+            "probability_sum": 672.9556397795677,
+            "positive_count": 186
+          },
+          {
+            "bin": 4,
+            "count": 1301,
+            "probability_sum": 586.878850966692,
+            "positive_count": 68
+          },
+          {
+            "bin": 5,
+            "count": 1886,
+            "probability_sum": 1034.7048373818398,
+            "positive_count": 164
+          },
+          {
+            "bin": 6,
+            "count": 2682,
+            "probability_sum": 1749.5684924721718,
+            "positive_count": 466
+          },
+          {
+            "bin": 7,
+            "count": 2195,
+            "probability_sum": 1642.3423171043396,
+            "positive_count": 697
+          },
+          {
+            "bin": 8,
+            "count": 397,
+            "probability_sum": 323.17081958055496,
+            "positive_count": 116
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.12259406471716185,
+        "average_precision": 0.6363937374523159,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.2726845421420289,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 78516,
+            "probability_sum": 967.2205993766693,
+            "positive_count": 1543
+          },
+          {
+            "bin": 1,
+            "count": 12022,
+            "probability_sum": 1710.8535398170352,
+            "positive_count": 2384
+          },
+          {
+            "bin": 2,
+            "count": 9582,
+            "probability_sum": 2403.864276498556,
+            "positive_count": 958
+          },
+          {
+            "bin": 3,
+            "count": 10264,
+            "probability_sum": 3602.1115026474,
+            "positive_count": 2033
+          },
+          {
+            "bin": 4,
+            "count": 10060,
+            "probability_sum": 4536.953828424215,
+            "positive_count": 2697
+          },
+          {
+            "bin": 5,
+            "count": 10028,
+            "probability_sum": 5480.645348072052,
+            "positive_count": 2353
+          },
+          {
+            "bin": 6,
+            "count": 6571,
+            "probability_sum": 4256.6171716451645,
+            "positive_count": 1891
+          },
+          {
+            "bin": 7,
+            "count": 7309,
+            "probability_sum": 5435.533481836319,
+            "positive_count": 3381
+          },
+          {
+            "bin": 8,
+            "count": 6823,
+            "probability_sum": 5806.762474834919,
+            "positive_count": 3821
+          },
+          {
+            "bin": 9,
+            "count": 10305,
+            "probability_sum": 9832.537641942501,
+            "positive_count": 8540
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.0423103687243582,
+        "average_precision": 0.16521861863287707,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.07655379246480092,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 135020,
+            "probability_sum": 829.8010791255638,
+            "positive_count": 594
+          },
+          {
+            "bin": 1,
+            "count": 7232,
+            "probability_sum": 1140.6590132042766,
+            "positive_count": 376
+          },
+          {
+            "bin": 2,
+            "count": 4805,
+            "probability_sum": 1177.9982800036669,
+            "positive_count": 274
+          },
+          {
+            "bin": 3,
+            "count": 1761,
+            "probability_sum": 596.3576639592648,
+            "positive_count": 42
+          },
+          {
+            "bin": 4,
+            "count": 905,
+            "probability_sum": 404.3228131234646,
+            "positive_count": 13
+          },
+          {
+            "bin": 5,
+            "count": 1574,
+            "probability_sum": 872.9598097205162,
+            "positive_count": 10
+          },
+          {
+            "bin": 6,
+            "count": 3973,
+            "probability_sum": 2604.861657202244,
+            "positive_count": 582
+          },
+          {
+            "bin": 7,
+            "count": 5051,
+            "probability_sum": 3788.503270506859,
+            "positive_count": 998
+          },
+          {
+            "bin": 8,
+            "count": 1159,
+            "probability_sum": 946.4428203701973,
+            "positive_count": 248
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E2",
+    "seed": 202,
+    "macro4": 0.4226093259315993,
+    "macro3": 0.5634791012421324,
+    "accuracy": 0.8406551894971513,
+    "C2_precision": 0.30520393811533053,
+    "C2_recall": 0.34587185208798216,
+    "C2_f1": 0.32426778242677823,
+    "C2_TP": 1085,
+    "C2_FP": 2470,
+    "C3_predictions": 0,
+    "confusion_matrix": [
+      [
+        124563,
+        7052,
+        264,
+        0
+      ],
+      [
+        14157,
+        10101,
+        2206,
+        0
+      ],
+      [
+        495,
+        1557,
+        1085,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.021414477987936262,
+        "average_precision": 0.24514535236350551,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.06198064399921443,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 128223,
+            "probability_sum": 2596.9044434294046,
+            "positive_count": 207
+          },
+          {
+            "bin": 1,
+            "count": 18222,
+            "probability_sum": 2612.269160941243,
+            "positive_count": 901
+          },
+          {
+            "bin": 2,
+            "count": 7371,
+            "probability_sum": 1807.6374053508043,
+            "positive_count": 590
+          },
+          {
+            "bin": 3,
+            "count": 4562,
+            "probability_sum": 1559.5632924735546,
+            "positive_count": 350
+          },
+          {
+            "bin": 4,
+            "count": 2834,
+            "probability_sum": 1294.9101437032223,
+            "positive_count": 967
+          },
+          {
+            "bin": 5,
+            "count": 268,
+            "probability_sum": 137.3499470949173,
+            "positive_count": 122
+          },
+          {
+            "bin": 6,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 7,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.1047624858222982,
+        "average_precision": 0.6813328655214199,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.25862882515104224,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 64839,
+            "probability_sum": 3446.0457117529586,
+            "positive_count": 1199
+          },
+          {
+            "bin": 1,
+            "count": 29580,
+            "probability_sum": 4247.611705392599,
+            "positive_count": 2082
+          },
+          {
+            "bin": 2,
+            "count": 13712,
+            "probability_sum": 3415.011894762516,
+            "positive_count": 2428
+          },
+          {
+            "bin": 3,
+            "count": 12237,
+            "probability_sum": 4232.899568349123,
+            "positive_count": 3000
+          },
+          {
+            "bin": 4,
+            "count": 10324,
+            "probability_sum": 4640.394886165857,
+            "positive_count": 3321
+          },
+          {
+            "bin": 5,
+            "count": 8513,
+            "probability_sum": 4676.761495113373,
+            "positive_count": 2628
+          },
+          {
+            "bin": 6,
+            "count": 6721,
+            "probability_sum": 4346.659157335758,
+            "positive_count": 2727
+          },
+          {
+            "bin": 7,
+            "count": 6803,
+            "probability_sum": 5125.652147769928,
+            "positive_count": 4425
+          },
+          {
+            "bin": 8,
+            "count": 5171,
+            "probability_sum": 4336.116310894489,
+            "positive_count": 4211
+          },
+          {
+            "bin": 9,
+            "count": 3580,
+            "probability_sum": 3296.2298078536987,
+            "positive_count": 3580
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.025179807993379454,
+        "average_precision": 0.26104343878816355,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.0777584118088086,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 121783,
+            "probability_sum": 2917.6263719808194,
+            "positive_count": 204
+          },
+          {
+            "bin": 1,
+            "count": 20925,
+            "probability_sum": 3017.4583556503057,
+            "positive_count": 471
+          },
+          {
+            "bin": 2,
+            "count": 7516,
+            "probability_sum": 1827.8745306283236,
+            "positive_count": 669
+          },
+          {
+            "bin": 3,
+            "count": 4080,
+            "probability_sum": 1424.502125352621,
+            "positive_count": 224
+          },
+          {
+            "bin": 4,
+            "count": 5382,
+            "probability_sum": 2432.153305798769,
+            "positive_count": 847
+          },
+          {
+            "bin": 5,
+            "count": 1791,
+            "probability_sum": 935.0006563663483,
+            "positive_count": 719
+          },
+          {
+            "bin": 6,
+            "count": 3,
+            "probability_sum": 1.8129931092262268,
+            "positive_count": 3
+          },
+          {
+            "bin": 7,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E2",
+    "seed": 303,
+    "macro4": 0.3867179141839522,
+    "macro3": 0.515623885578603,
+    "accuracy": 0.7659338617785484,
+    "C2_precision": 0.16938950988822013,
+    "C2_recall": 0.3767931144405483,
+    "C2_f1": 0.2337123084527929,
+    "C2_TP": 1182,
+    "C2_FP": 5796,
+    "C3_predictions": 3660,
+    "confusion_matrix": [
+      [
+        109568,
+        18475,
+        2620,
+        1216
+      ],
+      [
+        8240,
+        12933,
+        3176,
+        2115
+      ],
+      [
+        204,
+        1422,
+        1182,
+        329
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.02635431330614019,
+        "average_precision": 0.20953646124140116,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.056194334217110516,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 137087,
+            "probability_sum": 1072.6105898861229,
+            "positive_count": 583
+          },
+          {
+            "bin": 1,
+            "count": 6635,
+            "probability_sum": 973.2287991195917,
+            "positive_count": 363
+          },
+          {
+            "bin": 2,
+            "count": 5973,
+            "probability_sum": 1445.6818006187677,
+            "positive_count": 595
+          },
+          {
+            "bin": 3,
+            "count": 3811,
+            "probability_sum": 1315.7868724763393,
+            "positive_count": 123
+          },
+          {
+            "bin": 4,
+            "count": 3572,
+            "probability_sum": 1612.831900805235,
+            "positive_count": 523
+          },
+          {
+            "bin": 5,
+            "count": 2251,
+            "probability_sum": 1241.3718019127846,
+            "positive_count": 215
+          },
+          {
+            "bin": 6,
+            "count": 1977,
+            "probability_sum": 1289.4930589795113,
+            "positive_count": 664
+          },
+          {
+            "bin": 7,
+            "count": 174,
+            "probability_sum": 123.25626558065414,
+            "positive_count": 71
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.1354829823543414,
+        "average_precision": 0.6751446122015465,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.30057622149371893,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 78502,
+            "probability_sum": 1326.720166479412,
+            "positive_count": 2829
+          },
+          {
+            "bin": 1,
+            "count": 7550,
+            "probability_sum": 1135.2916488200426,
+            "positive_count": 633
+          },
+          {
+            "bin": 2,
+            "count": 10114,
+            "probability_sum": 2512.980570062995,
+            "positive_count": 1269
+          },
+          {
+            "bin": 3,
+            "count": 10181,
+            "probability_sum": 3627.9692605137825,
+            "positive_count": 1229
+          },
+          {
+            "bin": 4,
+            "count": 9092,
+            "probability_sum": 4086.3314351141453,
+            "positive_count": 1727
+          },
+          {
+            "bin": 5,
+            "count": 7177,
+            "probability_sum": 3957.675390601158,
+            "positive_count": 1777
+          },
+          {
+            "bin": 6,
+            "count": 7262,
+            "probability_sum": 4703.560564756393,
+            "positive_count": 1381
+          },
+          {
+            "bin": 7,
+            "count": 8578,
+            "probability_sum": 6495.328104734421,
+            "positive_count": 2768
+          },
+          {
+            "bin": 8,
+            "count": 11762,
+            "probability_sum": 9978.89823615551,
+            "positive_count": 6611
+          },
+          {
+            "bin": 9,
+            "count": 11262,
+            "probability_sum": 10712.292869567871,
+            "positive_count": 9377
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.0368742298328519,
+        "average_precision": 0.16057658461568408,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.07541731463528015,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 134288,
+            "probability_sum": 1115.3155969621275,
+            "positive_count": 569
+          },
+          {
+            "bin": 1,
+            "count": 4028,
+            "probability_sum": 612.642942763865,
+            "positive_count": 172
+          },
+          {
+            "bin": 2,
+            "count": 5752,
+            "probability_sum": 1384.0743803530931,
+            "positive_count": 553
+          },
+          {
+            "bin": 3,
+            "count": 3266,
+            "probability_sum": 1143.8497713506222,
+            "positive_count": 5
+          },
+          {
+            "bin": 4,
+            "count": 5168,
+            "probability_sum": 2341.478660672903,
+            "positive_count": 360
+          },
+          {
+            "bin": 5,
+            "count": 3871,
+            "probability_sum": 2082.1867287755013,
+            "positive_count": 197
+          },
+          {
+            "bin": 6,
+            "count": 3176,
+            "probability_sum": 2113.426591694355,
+            "positive_count": 873
+          },
+          {
+            "bin": 7,
+            "count": 1931,
+            "probability_sum": 1385.4132947325706,
+            "positive_count": 408
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E2",
+    "seed": 404,
+    "macro4": 0.3778058044286005,
+    "macro3": 0.5037410725714674,
+    "accuracy": 0.7984208570720832,
+    "C2_precision": 0.18924216027874566,
+    "C2_recall": 0.5540325151418553,
+    "C2_f1": 0.2821199577956335,
+    "C2_TP": 1738,
+    "C2_FP": 7446,
+    "C3_predictions": 3141,
+    "confusion_matrix": [
+      [
+        120509,
+        7278,
+        3137,
+        955
+      ],
+      [
+        13387,
+        6682,
+        4309,
+        2086
+      ],
+      [
+        448,
+        851,
+        1738,
+        100
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.028317860239092506,
+        "average_precision": 0.21937879570629154,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.05564856299237897,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 140480,
+            "probability_sum": 1153.00864886079,
+            "positive_count": 705
+          },
+          {
+            "bin": 1,
+            "count": 6783,
+            "probability_sum": 992.7833474203944,
+            "positive_count": 545
+          },
+          {
+            "bin": 2,
+            "count": 3392,
+            "probability_sum": 835.1582812219858,
+            "positive_count": 49
+          },
+          {
+            "bin": 3,
+            "count": 1930,
+            "probability_sum": 651.2905330955982,
+            "positive_count": 76
+          },
+          {
+            "bin": 4,
+            "count": 1786,
+            "probability_sum": 811.1413981616497,
+            "positive_count": 283
+          },
+          {
+            "bin": 5,
+            "count": 2464,
+            "probability_sum": 1359.2446131706238,
+            "positive_count": 353
+          },
+          {
+            "bin": 6,
+            "count": 2802,
+            "probability_sum": 1800.6236520409584,
+            "positive_count": 431
+          },
+          {
+            "bin": 7,
+            "count": 1823,
+            "probability_sum": 1366.8165850639343,
+            "positive_count": 694
+          },
+          {
+            "bin": 8,
+            "count": 20,
+            "probability_sum": 16.062892973423004,
+            "positive_count": 1
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.11253848065914644,
+        "average_precision": 0.6343005887020549,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.22689939872345175,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 89373,
+            "probability_sum": 1716.7114159812336,
+            "positive_count": 2847
+          },
+          {
+            "bin": 1,
+            "count": 15757,
+            "probability_sum": 2424.526056692004,
+            "positive_count": 3356
+          },
+          {
+            "bin": 2,
+            "count": 10891,
+            "probability_sum": 2708.2221740335226,
+            "positive_count": 2732
+          },
+          {
+            "bin": 3,
+            "count": 7677,
+            "probability_sum": 2682.203869640827,
+            "positive_count": 1849
+          },
+          {
+            "bin": 4,
+            "count": 6611,
+            "probability_sum": 2936.6229546666145,
+            "positive_count": 1412
+          },
+          {
+            "bin": 5,
+            "count": 4779,
+            "probability_sum": 2633.640093624592,
+            "positive_count": 1708
+          },
+          {
+            "bin": 6,
+            "count": 7495,
+            "probability_sum": 4849.643213391304,
+            "positive_count": 2268
+          },
+          {
+            "bin": 7,
+            "count": 2964,
+            "probability_sum": 2211.6018527150154,
+            "positive_count": 950
+          },
+          {
+            "bin": 8,
+            "count": 7578,
+            "probability_sum": 6425.29403591156,
+            "positive_count": 5459
+          },
+          {
+            "bin": 9,
+            "count": 8355,
+            "probability_sum": 8051.249239206314,
+            "positive_count": 7020
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.04047856855991826,
+        "average_precision": 0.1652023277053617,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.0722798544911918,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 136930,
+            "probability_sum": 1014.6322871409757,
+            "positive_count": 690
+          },
+          {
+            "bin": 1,
+            "count": 7388,
+            "probability_sum": 1041.441528312862,
+            "positive_count": 546
+          },
+          {
+            "bin": 2,
+            "count": 3318,
+            "probability_sum": 810.4131388068199,
+            "positive_count": 55
+          },
+          {
+            "bin": 3,
+            "count": 1540,
+            "probability_sum": 532.458844602108,
+            "positive_count": 8
+          },
+          {
+            "bin": 4,
+            "count": 1248,
+            "probability_sum": 563.9579840302467,
+            "positive_count": 0
+          },
+          {
+            "bin": 5,
+            "count": 2219,
+            "probability_sum": 1223.7218685150146,
+            "positive_count": 166
+          },
+          {
+            "bin": 6,
+            "count": 3478,
+            "probability_sum": 2278.093251645565,
+            "positive_count": 432
+          },
+          {
+            "bin": 7,
+            "count": 3095,
+            "probability_sum": 2330.6051476597786,
+            "positive_count": 820
+          },
+          {
+            "bin": 8,
+            "count": 2264,
+            "probability_sum": 1876.4268525242805,
+            "positive_count": 420
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E3",
+    "seed": 42,
+    "macro4": 0.3894296647403433,
+    "macro3": 0.5192395529871244,
+    "accuracy": 0.8127384196185287,
+    "C2_precision": 0.2142112940195874,
+    "C2_recall": 0.3277016257570928,
+    "C2_f1": 0.2590725806451613,
+    "C2_TP": 1028,
+    "C2_FP": 3771,
+    "C3_predictions": 2616,
+    "confusion_matrix": [
+      [
+        121414,
+        8619,
+        1212,
+        634
+      ],
+      [
+        13469,
+        8799,
+        2559,
+        1637
+      ],
+      [
+        551,
+        1213,
+        1028,
+        345
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.02228906824004109,
+        "average_precision": 0.23065146541709217,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.04500843211698018,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 143008,
+            "probability_sum": 1495.4957109444804,
+            "positive_count": 935
+          },
+          {
+            "bin": 1,
+            "count": 6816,
+            "probability_sum": 1007.3914200216532,
+            "positive_count": 347
+          },
+          {
+            "bin": 2,
+            "count": 4374,
+            "probability_sum": 1079.7603746205568,
+            "positive_count": 606
+          },
+          {
+            "bin": 3,
+            "count": 2357,
+            "probability_sum": 817.8904293179512,
+            "positive_count": 141
+          },
+          {
+            "bin": 4,
+            "count": 1891,
+            "probability_sum": 851.4339343309402,
+            "positive_count": 180
+          },
+          {
+            "bin": 5,
+            "count": 1224,
+            "probability_sum": 662.3609265685081,
+            "positive_count": 184
+          },
+          {
+            "bin": 6,
+            "count": 387,
+            "probability_sum": 250.9995999932289,
+            "positive_count": 77
+          },
+          {
+            "bin": 7,
+            "count": 1035,
+            "probability_sum": 784.0979301929474,
+            "positive_count": 480
+          },
+          {
+            "bin": 8,
+            "count": 388,
+            "probability_sum": 318.53129225969315,
+            "positive_count": 187
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.11245722201612815,
+        "average_precision": 0.6268844412375172,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.2375975980443638,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 81882,
+            "probability_sum": 1766.9233706771047,
+            "positive_count": 2649
+          },
+          {
+            "bin": 1,
+            "count": 11129,
+            "probability_sum": 1786.4924210980535,
+            "positive_count": 1728
+          },
+          {
+            "bin": 2,
+            "count": 14237,
+            "probability_sum": 3471.812101587653,
+            "positive_count": 2781
+          },
+          {
+            "bin": 3,
+            "count": 12045,
+            "probability_sum": 4218.1151939332485,
+            "positive_count": 2572
+          },
+          {
+            "bin": 4,
+            "count": 12064,
+            "probability_sum": 5464.137113779783,
+            "positive_count": 2793
+          },
+          {
+            "bin": 5,
+            "count": 9377,
+            "probability_sum": 5092.314023673534,
+            "positive_count": 3359
+          },
+          {
+            "bin": 6,
+            "count": 5693,
+            "probability_sum": 3702.6596652269363,
+            "positive_count": 2679
+          },
+          {
+            "bin": 7,
+            "count": 5890,
+            "probability_sum": 4427.250802338123,
+            "positive_count": 3451
+          },
+          {
+            "bin": 8,
+            "count": 3009,
+            "probability_sum": 2516.3490257263184,
+            "positive_count": 2119
+          },
+          {
+            "bin": 9,
+            "count": 6154,
+            "probability_sum": 5921.206414163113,
+            "positive_count": 5470
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.028375515131474998,
+        "average_precision": 0.23422607095487824,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.05976786442258108,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 140171,
+            "probability_sum": 1685.3741228181898,
+            "positive_count": 926
+          },
+          {
+            "bin": 1,
+            "count": 5858,
+            "probability_sum": 855.0681261196733,
+            "positive_count": 202
+          },
+          {
+            "bin": 2,
+            "count": 3289,
+            "probability_sum": 806.7001764327288,
+            "positive_count": 267
+          },
+          {
+            "bin": 3,
+            "count": 2985,
+            "probability_sum": 1060.153297394514,
+            "positive_count": 179
+          },
+          {
+            "bin": 4,
+            "count": 3822,
+            "probability_sum": 1710.8736174106598,
+            "positive_count": 265
+          },
+          {
+            "bin": 5,
+            "count": 2097,
+            "probability_sum": 1136.8998454213142,
+            "positive_count": 187
+          },
+          {
+            "bin": 6,
+            "count": 938,
+            "probability_sum": 612.7234679460526,
+            "positive_count": 199
+          },
+          {
+            "bin": 7,
+            "count": 1802,
+            "probability_sum": 1358.4154483675957,
+            "positive_count": 681
+          },
+          {
+            "bin": 8,
+            "count": 518,
+            "probability_sum": 425.10664504766464,
+            "positive_count": 231
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E3",
+    "seed": 101,
+    "macro4": 0.3911953040826,
+    "macro3": 0.5215937387768,
+    "accuracy": 0.7758607877136487,
+    "C2_precision": 0.18288515822314663,
+    "C2_recall": 0.39241313356710233,
+    "C2_f1": 0.24949331171463315,
+    "C2_TP": 1231,
+    "C2_FP": 5500,
+    "C3_predictions": 0,
+    "confusion_matrix": [
+      [
+        110969,
+        18229,
+        2681,
+        0
+      ],
+      [
+        10559,
+        13086,
+        2819,
+        0
+      ],
+      [
+        247,
+        1659,
+        1231,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.0269769693217489,
+        "average_precision": 0.17948096349473724,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.07385753126066236,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 126254,
+            "probability_sum": 2969.4625794263557,
+            "positive_count": 417
+          },
+          {
+            "bin": 1,
+            "count": 18724,
+            "probability_sum": 2683.172095425427,
+            "positive_count": 1071
+          },
+          {
+            "bin": 2,
+            "count": 7181,
+            "probability_sum": 1726.8422615528107,
+            "positive_count": 281
+          },
+          {
+            "bin": 3,
+            "count": 3010,
+            "probability_sum": 1043.4798194468021,
+            "positive_count": 104
+          },
+          {
+            "bin": 4,
+            "count": 2266,
+            "probability_sum": 1010.8415267467499,
+            "positive_count": 231
+          },
+          {
+            "bin": 5,
+            "count": 1656,
+            "probability_sum": 912.1831060647964,
+            "positive_count": 265
+          },
+          {
+            "bin": 6,
+            "count": 1954,
+            "probability_sum": 1263.7614822387695,
+            "positive_count": 614
+          },
+          {
+            "bin": 7,
+            "count": 435,
+            "probability_sum": 316.77127707004547,
+            "positive_count": 154
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.1461733616852525,
+        "average_precision": 0.5952065669310884,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.3254521649285523,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 63512,
+            "probability_sum": 3564.6640146356076,
+            "positive_count": 857
+          },
+          {
+            "bin": 1,
+            "count": 21000,
+            "probability_sum": 3117.197007894516,
+            "positive_count": 2246
+          },
+          {
+            "bin": 2,
+            "count": 9955,
+            "probability_sum": 2486.4809953272343,
+            "positive_count": 1861
+          },
+          {
+            "bin": 3,
+            "count": 12149,
+            "probability_sum": 4222.960109621286,
+            "positive_count": 2522
+          },
+          {
+            "bin": 4,
+            "count": 8358,
+            "probability_sum": 3741.091949492693,
+            "positive_count": 1773
+          },
+          {
+            "bin": 5,
+            "count": 8637,
+            "probability_sum": 4677.808621942997,
+            "positive_count": 1908
+          },
+          {
+            "bin": 6,
+            "count": 7935,
+            "probability_sum": 5175.717042922974,
+            "positive_count": 2692
+          },
+          {
+            "bin": 7,
+            "count": 9969,
+            "probability_sum": 7487.8947949409485,
+            "positive_count": 3657
+          },
+          {
+            "bin": 8,
+            "count": 9324,
+            "probability_sum": 7904.388439416885,
+            "positive_count": 4244
+          },
+          {
+            "bin": 9,
+            "count": 10641,
+            "probability_sum": 10175.812616467476,
+            "positive_count": 7841
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.031194043143315673,
+        "average_precision": 0.1531253847668353,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.08788919493368062,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 120051,
+            "probability_sum": 3337.99435228901,
+            "positive_count": 245
+          },
+          {
+            "bin": 1,
+            "count": 20282,
+            "probability_sum": 2920.2713408842683,
+            "positive_count": 1091
+          },
+          {
+            "bin": 2,
+            "count": 9997,
+            "probability_sum": 2420.669140353799,
+            "positive_count": 405
+          },
+          {
+            "bin": 3,
+            "count": 3517,
+            "probability_sum": 1210.3021327853203,
+            "positive_count": 88
+          },
+          {
+            "bin": 4,
+            "count": 2305,
+            "probability_sum": 1033.0732594132423,
+            "positive_count": 151
+          },
+          {
+            "bin": 5,
+            "count": 2419,
+            "probability_sum": 1328.647180378437,
+            "positive_count": 362
+          },
+          {
+            "bin": 6,
+            "count": 2231,
+            "probability_sum": 1446.690073609352,
+            "positive_count": 617
+          },
+          {
+            "bin": 7,
+            "count": 677,
+            "probability_sum": 493.8995866179466,
+            "positive_count": 178
+          },
+          {
+            "bin": 8,
+            "count": 1,
+            "probability_sum": 0.8001315593719482,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E3",
+    "seed": 202,
+    "macro4": 0.3728752372258194,
+    "macro3": 0.4971669829677592,
+    "accuracy": 0.7600260094129304,
+    "C2_precision": 0.16128355704697986,
+    "C2_recall": 0.4902773350334715,
+    "C2_f1": 0.24272074489071255,
+    "C2_TP": 1538,
+    "C2_FP": 7998,
+    "C3_predictions": 4868,
+    "confusion_matrix": [
+      [
+        111754,
+        14014,
+        4225,
+        1886
+      ],
+      [
+        10578,
+        9437,
+        3773,
+        2676
+      ],
+      [
+        260,
+        1033,
+        1538,
+        306
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.030834966484098822,
+        "average_precision": 0.17400559093396772,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.06173166552777599,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 137484,
+            "probability_sum": 734.1356132505634,
+            "positive_count": 569
+          },
+          {
+            "bin": 1,
+            "count": 3652,
+            "probability_sum": 572.1759342104197,
+            "positive_count": 69
+          },
+          {
+            "bin": 2,
+            "count": 6787,
+            "probability_sum": 1748.7206681966782,
+            "positive_count": 638
+          },
+          {
+            "bin": 3,
+            "count": 3753,
+            "probability_sum": 1278.4775015413761,
+            "positive_count": 255
+          },
+          {
+            "bin": 4,
+            "count": 2590,
+            "probability_sum": 1176.5123451054096,
+            "positive_count": 298
+          },
+          {
+            "bin": 5,
+            "count": 3764,
+            "probability_sum": 2070.9540919065475,
+            "positive_count": 427
+          },
+          {
+            "bin": 6,
+            "count": 1901,
+            "probability_sum": 1227.5418452620506,
+            "positive_count": 450
+          },
+          {
+            "bin": 7,
+            "count": 1404,
+            "probability_sum": 1041.2608389854431,
+            "positive_count": 387
+          },
+          {
+            "bin": 8,
+            "count": 145,
+            "probability_sum": 118.6505109667778,
+            "positive_count": 44
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.1281695192595582,
+        "average_precision": 0.6432553959799643,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.2718077477882481,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 82969,
+            "probability_sum": 972.0434179745207,
+            "positive_count": 3053
+          },
+          {
+            "bin": 1,
+            "count": 10776,
+            "probability_sum": 1529.0204894393682,
+            "positive_count": 1145
+          },
+          {
+            "bin": 2,
+            "count": 9571,
+            "probability_sum": 2406.5651167035103,
+            "positive_count": 1725
+          },
+          {
+            "bin": 3,
+            "count": 6428,
+            "probability_sum": 2237.531591773033,
+            "positive_count": 1726
+          },
+          {
+            "bin": 4,
+            "count": 8926,
+            "probability_sum": 4090.572678744793,
+            "positive_count": 1615
+          },
+          {
+            "bin": 5,
+            "count": 9560,
+            "probability_sum": 5193.23703622818,
+            "positive_count": 1930
+          },
+          {
+            "bin": 6,
+            "count": 6262,
+            "probability_sum": 4055.354102253914,
+            "positive_count": 1668
+          },
+          {
+            "bin": 7,
+            "count": 8046,
+            "probability_sum": 6074.560213208199,
+            "positive_count": 2758
+          },
+          {
+            "bin": 8,
+            "count": 7654,
+            "probability_sum": 6540.4671630859375,
+            "positive_count": 4834
+          },
+          {
+            "bin": 9,
+            "count": 11288,
+            "probability_sum": 10792.163303434849,
+            "positive_count": 9147
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.04732110651561115,
+        "average_precision": 0.1273826828189519,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.08481091798926595,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 134703,
+            "probability_sum": 852.6473793976375,
+            "positive_count": 569
+          },
+          {
+            "bin": 1,
+            "count": 2279,
+            "probability_sum": 334.16750963777304,
+            "positive_count": 18
+          },
+          {
+            "bin": 2,
+            "count": 5744,
+            "probability_sum": 1481.7895449101925,
+            "positive_count": 432
+          },
+          {
+            "bin": 3,
+            "count": 3677,
+            "probability_sum": 1254.8101910948753,
+            "positive_count": 186
+          },
+          {
+            "bin": 4,
+            "count": 2338,
+            "probability_sum": 1057.6476776599884,
+            "positive_count": 245
+          },
+          {
+            "bin": 5,
+            "count": 3693,
+            "probability_sum": 2023.8817600011826,
+            "positive_count": 281
+          },
+          {
+            "bin": 6,
+            "count": 3269,
+            "probability_sum": 2120.459337055683,
+            "positive_count": 463
+          },
+          {
+            "bin": 7,
+            "count": 3403,
+            "probability_sum": 2544.4039566516876,
+            "positive_count": 601
+          },
+          {
+            "bin": 8,
+            "count": 2104,
+            "probability_sum": 1779.3067074418068,
+            "positive_count": 303
+          },
+          {
+            "bin": 9,
+            "count": 270,
+            "probability_sum": 246.15297305583954,
+            "positive_count": 39
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E3",
+    "seed": 303,
+    "macro4": 0.3874675923189664,
+    "macro3": 0.5166234564252885,
+    "accuracy": 0.7483279663116176,
+    "C2_precision": 0.1836827024581511,
+    "C2_recall": 0.38826904686005737,
+    "C2_f1": 0.2493857493857494,
+    "C2_TP": 1218,
+    "C2_FP": 5413,
+    "C3_predictions": 541,
+    "confusion_matrix": [
+      [
+        104443,
+        24695,
+        2399,
+        342
+      ],
+      [
+        8200,
+        15179,
+        3014,
+        71
+      ],
+      [
+        204,
+        1587,
+        1218,
+        128
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.026871284092190226,
+        "average_precision": 0.22719457336897766,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.067658188240238,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 127807,
+            "probability_sum": 1759.199312965182,
+            "positive_count": 544
+          },
+          {
+            "bin": 1,
+            "count": 15591,
+            "probability_sum": 2246.8776611089706,
+            "positive_count": 606
+          },
+          {
+            "bin": 2,
+            "count": 6668,
+            "probability_sum": 1656.7640427649021,
+            "positive_count": 288
+          },
+          {
+            "bin": 3,
+            "count": 4399,
+            "probability_sum": 1521.3927479982376,
+            "positive_count": 236
+          },
+          {
+            "bin": 4,
+            "count": 3565,
+            "probability_sum": 1595.801628023386,
+            "positive_count": 543
+          },
+          {
+            "bin": 5,
+            "count": 1646,
+            "probability_sum": 887.6032213568687,
+            "positive_count": 188
+          },
+          {
+            "bin": 6,
+            "count": 883,
+            "probability_sum": 578.3277825117111,
+            "positive_count": 245
+          },
+          {
+            "bin": 7,
+            "count": 902,
+            "probability_sum": 664.1307138204575,
+            "positive_count": 485
+          },
+          {
+            "bin": 8,
+            "count": 19,
+            "probability_sum": 15.347126483917236,
+            "positive_count": 2
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.14854714017522752,
+        "average_precision": 0.6557065820915902,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.32144620881959785,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 73697,
+            "probability_sum": 1319.6907839874038,
+            "positive_count": 1279
+          },
+          {
+            "bin": 1,
+            "count": 13424,
+            "probability_sum": 2061.2965924590826,
+            "positive_count": 2306
+          },
+          {
+            "bin": 2,
+            "count": 6983,
+            "probability_sum": 1713.2935892492533,
+            "positive_count": 328
+          },
+          {
+            "bin": 3,
+            "count": 5350,
+            "probability_sum": 1893.4433227479458,
+            "positive_count": 1079
+          },
+          {
+            "bin": 4,
+            "count": 7776,
+            "probability_sum": 3542.4059650301933,
+            "positive_count": 1822
+          },
+          {
+            "bin": 5,
+            "count": 9904,
+            "probability_sum": 5429.404199540615,
+            "positive_count": 2160
+          },
+          {
+            "bin": 6,
+            "count": 10298,
+            "probability_sum": 6689.493267416954,
+            "positive_count": 2624
+          },
+          {
+            "bin": 7,
+            "count": 9132,
+            "probability_sum": 6862.638935804367,
+            "positive_count": 2655
+          },
+          {
+            "bin": 8,
+            "count": 12414,
+            "probability_sum": 10625.438207387924,
+            "positive_count": 5178
+          },
+          {
+            "bin": 9,
+            "count": 12502,
+            "probability_sum": 11770.028936564922,
+            "positive_count": 10170
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.03228023075667207,
+        "average_precision": 0.23928389373372033,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.08429499626284859,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 121652,
+            "probability_sum": 1817.5091880450636,
+            "positive_count": 453
+          },
+          {
+            "bin": 1,
+            "count": 16569,
+            "probability_sum": 2446.2616144046187,
+            "positive_count": 481
+          },
+          {
+            "bin": 2,
+            "count": 6909,
+            "probability_sum": 1731.0210688710213,
+            "positive_count": 7
+          },
+          {
+            "bin": 3,
+            "count": 6275,
+            "probability_sum": 2161.2470512092113,
+            "positive_count": 136
+          },
+          {
+            "bin": 4,
+            "count": 3772,
+            "probability_sum": 1702.9567862451077,
+            "positive_count": 638
+          },
+          {
+            "bin": 5,
+            "count": 4017,
+            "probability_sum": 2189.3134074807167,
+            "positive_count": 672
+          },
+          {
+            "bin": 6,
+            "count": 1338,
+            "probability_sum": 863.294537961483,
+            "positive_count": 249
+          },
+          {
+            "bin": 7,
+            "count": 927,
+            "probability_sum": 683.3738185167313,
+            "positive_count": 498
+          },
+          {
+            "bin": 8,
+            "count": 21,
+            "probability_sum": 16.978523790836334,
+            "positive_count": 3
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "E3",
+    "seed": 404,
+    "macro4": 0.3998540104138413,
+    "macro3": 0.5331386805517884,
+    "accuracy": 0.8035050780282388,
+    "C2_precision": 0.26709796672828096,
+    "C2_recall": 0.2763787057698438,
+    "C2_f1": 0.2716590944696851,
+    "C2_TP": 867,
+    "C2_FP": 2379,
+    "C3_predictions": 2966,
+    "confusion_matrix": [
+      [
+        117805,
+        12352,
+        290,
+        1432
+      ],
+      [
+        11946,
+        11078,
+        2089,
+        1351
+      ],
+      [
+        204,
+        1883,
+        867,
+        183
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.0199066947227385,
+        "average_precision": 0.21752236055364263,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.041762717650743755,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 145013,
+            "probability_sum": 1848.31657362618,
+            "positive_count": 934
+          },
+          {
+            "bin": 1,
+            "count": 6333,
+            "probability_sum": 889.0427014753222,
+            "positive_count": 314
+          },
+          {
+            "bin": 2,
+            "count": 2452,
+            "probability_sum": 620.9163117557764,
+            "positive_count": 250
+          },
+          {
+            "bin": 3,
+            "count": 3585,
+            "probability_sum": 1254.3897821307182,
+            "positive_count": 572
+          },
+          {
+            "bin": 4,
+            "count": 1967,
+            "probability_sum": 858.4423094987869,
+            "positive_count": 345
+          },
+          {
+            "bin": 5,
+            "count": 1057,
+            "probability_sum": 579.5070732235909,
+            "positive_count": 304
+          },
+          {
+            "bin": 6,
+            "count": 1016,
+            "probability_sum": 652.6312998533249,
+            "positive_count": 403
+          },
+          {
+            "bin": 7,
+            "count": 57,
+            "probability_sum": 40.59759467840195,
+            "positive_count": 15
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.11881226482497277,
+        "average_precision": 0.651556652934562,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.26001575282247913,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 77810,
+            "probability_sum": 1664.804163151537,
+            "positive_count": 2126
+          },
+          {
+            "bin": 1,
+            "count": 17309,
+            "probability_sum": 2417.826117500663,
+            "positive_count": 2094
+          },
+          {
+            "bin": 2,
+            "count": 12576,
+            "probability_sum": 3145.2790841162205,
+            "positive_count": 2577
+          },
+          {
+            "bin": 3,
+            "count": 9022,
+            "probability_sum": 3145.667804837227,
+            "positive_count": 2209
+          },
+          {
+            "bin": 4,
+            "count": 9153,
+            "probability_sum": 4096.386039286852,
+            "positive_count": 1964
+          },
+          {
+            "bin": 5,
+            "count": 6903,
+            "probability_sum": 3779.4709396362305,
+            "positive_count": 1644
+          },
+          {
+            "bin": 6,
+            "count": 5474,
+            "probability_sum": 3544.709143936634,
+            "positive_count": 1649
+          },
+          {
+            "bin": 7,
+            "count": 6046,
+            "probability_sum": 4570.322558403015,
+            "positive_count": 2690
+          },
+          {
+            "bin": 8,
+            "count": 6266,
+            "probability_sum": 5318.775308430195,
+            "positive_count": 3764
+          },
+          {
+            "bin": 9,
+            "count": 10921,
+            "probability_sum": 10304.102606475353,
+            "positive_count": 8884
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.02941847313386243,
+        "average_precision": 0.13839648548874092,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.0637649404804254,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 138939,
+            "probability_sum": 2467.5163924271474,
+            "positive_count": 934
+          },
+          {
+            "bin": 1,
+            "count": 8228,
+            "probability_sum": 1148.7810830548406,
+            "positive_count": 182
+          },
+          {
+            "bin": 2,
+            "count": 3029,
+            "probability_sum": 746.9425813406706,
+            "positive_count": 285
+          },
+          {
+            "bin": 3,
+            "count": 3013,
+            "probability_sum": 1061.7274276316166,
+            "positive_count": 211
+          },
+          {
+            "bin": 4,
+            "count": 2437,
+            "probability_sum": 1073.2975614666939,
+            "positive_count": 349
+          },
+          {
+            "bin": 5,
+            "count": 2070,
+            "probability_sum": 1153.9502112865448,
+            "positive_count": 480
+          },
+          {
+            "bin": 6,
+            "count": 2196,
+            "probability_sum": 1413.5311440825462,
+            "positive_count": 500
+          },
+          {
+            "bin": 7,
+            "count": 912,
+            "probability_sum": 690.3710343241692,
+            "positive_count": 102
+          },
+          {
+            "bin": 8,
+            "count": 656,
+            "probability_sum": 540.6451531648636,
+            "positive_count": 94
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "SA",
+    "seed": 42,
+    "macro4": 0.3918740637843059,
+    "macro3": 0.5224987517124079,
+    "accuracy": 0.7510341837998514,
+    "C2_precision": 0.22950819672131148,
+    "C2_recall": 0.3436404207841887,
+    "C2_f1": 0.27521062037273425,
+    "C2_TP": 1078,
+    "C2_FP": 3619,
+    "C3_predictions": 5176,
+    "confusion_matrix": [
+      [
+        106752,
+        21408,
+        1244,
+        2475
+      ],
+      [
+        8302,
+        13447,
+        2375,
+        2340
+      ],
+      [
+        269,
+        1429,
+        1078,
+        361
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.02308231790090211,
+        "average_precision": 0.18972877640938193,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.04589174807819733,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 139806,
+            "probability_sum": 800.5859807277297,
+            "positive_count": 779
+          },
+          {
+            "bin": 1,
+            "count": 8684,
+            "probability_sum": 1351.9926282837987,
+            "positive_count": 264
+          },
+          {
+            "bin": 2,
+            "count": 4271,
+            "probability_sum": 1063.5496762096882,
+            "positive_count": 478
+          },
+          {
+            "bin": 3,
+            "count": 3161,
+            "probability_sum": 1160.6352177262306,
+            "positive_count": 437
+          },
+          {
+            "bin": 4,
+            "count": 2486,
+            "probability_sum": 1066.6090213656425,
+            "positive_count": 285
+          },
+          {
+            "bin": 5,
+            "count": 623,
+            "probability_sum": 345.63608825206757,
+            "positive_count": 233
+          },
+          {
+            "bin": 6,
+            "count": 2163,
+            "probability_sum": 1413.040144622326,
+            "positive_count": 543
+          },
+          {
+            "bin": 7,
+            "count": 286,
+            "probability_sum": 208.55072247982025,
+            "positive_count": 118
+          },
+          {
+            "bin": 8,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.14189692049587033,
+        "average_precision": 0.6472328486011354,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.30124218851117707,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 78740,
+            "probability_sum": 1191.837991036813,
+            "positive_count": 2680
+          },
+          {
+            "bin": 1,
+            "count": 10475,
+            "probability_sum": 1552.74720004946,
+            "positive_count": 1115
+          },
+          {
+            "bin": 2,
+            "count": 9135,
+            "probability_sum": 2299.5209829062223,
+            "positive_count": 583
+          },
+          {
+            "bin": 3,
+            "count": 4544,
+            "probability_sum": 1554.5208190083504,
+            "positive_count": 1400
+          },
+          {
+            "bin": 4,
+            "count": 9725,
+            "probability_sum": 4561.823909074068,
+            "positive_count": 2177
+          },
+          {
+            "bin": 5,
+            "count": 9391,
+            "probability_sum": 5076.305020451546,
+            "positive_count": 2382
+          },
+          {
+            "bin": 6,
+            "count": 7114,
+            "probability_sum": 4679.33563542366,
+            "positive_count": 1918
+          },
+          {
+            "bin": 7,
+            "count": 10150,
+            "probability_sum": 7538.531964361668,
+            "positive_count": 2707
+          },
+          {
+            "bin": 8,
+            "count": 10449,
+            "probability_sum": 8825.19514232874,
+            "positive_count": 4934
+          },
+          {
+            "bin": 9,
+            "count": 11757,
+            "probability_sum": 11364.769936144352,
+            "positive_count": 9705
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.03880477777533571,
+        "average_precision": 0.1285355750820227,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.07052732826047046,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 136370,
+            "probability_sum": 941.9495564267874,
+            "positive_count": 753
+          },
+          {
+            "bin": 1,
+            "count": 6869,
+            "probability_sum": 1015.741922326386,
+            "positive_count": 181
+          },
+          {
+            "bin": 2,
+            "count": 3510,
+            "probability_sum": 915.2604724466801,
+            "positive_count": 410
+          },
+          {
+            "bin": 3,
+            "count": 2235,
+            "probability_sum": 813.617664128542,
+            "positive_count": 220
+          },
+          {
+            "bin": 4,
+            "count": 3575,
+            "probability_sum": 1607.3188191652298,
+            "positive_count": 135
+          },
+          {
+            "bin": 5,
+            "count": 2720,
+            "probability_sum": 1473.9075229763985,
+            "positive_count": 234
+          },
+          {
+            "bin": 6,
+            "count": 2869,
+            "probability_sum": 1873.877606332302,
+            "positive_count": 542
+          },
+          {
+            "bin": 7,
+            "count": 1150,
+            "probability_sum": 879.6872887015343,
+            "positive_count": 332
+          },
+          {
+            "bin": 8,
+            "count": 2182,
+            "probability_sum": 1867.39211499691,
+            "positive_count": 330
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "SA",
+    "seed": 101,
+    "macro4": 0.35300405663473916,
+    "macro3": 0.47067207551298557,
+    "accuracy": 0.7527000247708695,
+    "C2_precision": 0.11366693570083401,
+    "C2_recall": 0.26936563595792157,
+    "C2_f1": 0.15987134613565415,
+    "C2_TP": 845,
+    "C2_FP": 6589,
+    "C3_predictions": 1636,
+    "confusion_matrix": [
+      [
+        109443,
+        18998,
+        2999,
+        439
+      ],
+      [
+        10463,
+        11258,
+        3590,
+        1153
+      ],
+      [
+        318,
+        1930,
+        845,
+        44
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.033127688030116585,
+        "average_precision": 0.11926069641055341,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.05071550851763514,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 141798,
+            "probability_sum": 485.38404025221126,
+            "positive_count": 1059
+          },
+          {
+            "bin": 1,
+            "count": 6211,
+            "probability_sum": 888.5777680501342,
+            "positive_count": 359
+          },
+          {
+            "bin": 2,
+            "count": 3093,
+            "probability_sum": 756.653844088316,
+            "positive_count": 339
+          },
+          {
+            "bin": 3,
+            "count": 1842,
+            "probability_sum": 644.6598978340626,
+            "positive_count": 328
+          },
+          {
+            "bin": 4,
+            "count": 1743,
+            "probability_sum": 781.7836805582047,
+            "positive_count": 233
+          },
+          {
+            "bin": 5,
+            "count": 1735,
+            "probability_sum": 956.3373442292213,
+            "positive_count": 194
+          },
+          {
+            "bin": 6,
+            "count": 1991,
+            "probability_sum": 1297.3201512694359,
+            "positive_count": 137
+          },
+          {
+            "bin": 7,
+            "count": 2100,
+            "probability_sum": 1568.0048302412033,
+            "positive_count": 266
+          },
+          {
+            "bin": 8,
+            "count": 905,
+            "probability_sum": 753.8212495446205,
+            "positive_count": 217
+          },
+          {
+            "bin": 9,
+            "count": 62,
+            "probability_sum": 56.997509360313416,
+            "positive_count": 5
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.12996807808278193,
+        "average_precision": 0.6588385355984323,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.2782509567988071,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 76388,
+            "probability_sum": 171.9455959742022,
+            "positive_count": 866
+          },
+          {
+            "bin": 1,
+            "count": 11882,
+            "probability_sum": 1861.4427828118205,
+            "positive_count": 2517
+          },
+          {
+            "bin": 2,
+            "count": 14341,
+            "probability_sum": 3545.937331497669,
+            "positive_count": 3009
+          },
+          {
+            "bin": 3,
+            "count": 9300,
+            "probability_sum": 3239.014299631119,
+            "positive_count": 1877
+          },
+          {
+            "bin": 4,
+            "count": 6786,
+            "probability_sum": 3023.819209754467,
+            "positive_count": 1458
+          },
+          {
+            "bin": 5,
+            "count": 6270,
+            "probability_sum": 3481.7376724481583,
+            "positive_count": 1877
+          },
+          {
+            "bin": 6,
+            "count": 10658,
+            "probability_sum": 6918.193309485912,
+            "positive_count": 2040
+          },
+          {
+            "bin": 7,
+            "count": 6136,
+            "probability_sum": 4608.03837454319,
+            "positive_count": 1508
+          },
+          {
+            "bin": 8,
+            "count": 6723,
+            "probability_sum": 5640.304420888424,
+            "positive_count": 3427
+          },
+          {
+            "bin": 9,
+            "count": 12996,
+            "probability_sum": 12441.531506836414,
+            "positive_count": 11022
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.043524835729169986,
+        "average_precision": 0.09617915514353148,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.06212648866937361,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 139857,
+            "probability_sum": 482.05591119785964,
+            "positive_count": 1051
+          },
+          {
+            "bin": 1,
+            "count": 6581,
+            "probability_sum": 934.1840353682637,
+            "positive_count": 348
+          },
+          {
+            "bin": 2,
+            "count": 3094,
+            "probability_sum": 756.2473264783621,
+            "positive_count": 329
+          },
+          {
+            "bin": 3,
+            "count": 1762,
+            "probability_sum": 615.5697460770607,
+            "positive_count": 316
+          },
+          {
+            "bin": 4,
+            "count": 1594,
+            "probability_sum": 713.8722938001156,
+            "positive_count": 211
+          },
+          {
+            "bin": 5,
+            "count": 1366,
+            "probability_sum": 752.0553134083748,
+            "positive_count": 150
+          },
+          {
+            "bin": 6,
+            "count": 1391,
+            "probability_sum": 904.7527375817299,
+            "positive_count": 85
+          },
+          {
+            "bin": 7,
+            "count": 1990,
+            "probability_sum": 1496.572072982788,
+            "positive_count": 170
+          },
+          {
+            "bin": 8,
+            "count": 2637,
+            "probability_sum": 2246.289578139782,
+            "positive_count": 351
+          },
+          {
+            "bin": 9,
+            "count": 1208,
+            "probability_sum": 1130.5863752961159,
+            "positive_count": 126
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "SA",
+    "seed": 202,
+    "macro4": 0.3607425533245746,
+    "macro3": 0.4809900710994328,
+    "accuracy": 0.7658967054743622,
+    "C2_precision": 0.1609798775153106,
+    "C2_recall": 0.5278928912974179,
+    "C2_f1": 0.2467222884386174,
+    "C2_TP": 1656,
+    "C2_FP": 8631,
+    "C3_predictions": 5180,
+    "confusion_matrix": [
+      [
+        115087,
+        10682,
+        4199,
+        1911
+      ],
+      [
+        12007,
+        6934,
+        4432,
+        3091
+      ],
+      [
+        553,
+        750,
+        1656,
+        178
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.030861940607328157,
+        "average_precision": 0.18300244256558662,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.058519912617232724,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 138478,
+            "probability_sum": 520.0427945557385,
+            "positive_count": 721
+          },
+          {
+            "bin": 1,
+            "count": 4870,
+            "probability_sum": 757.114535421133,
+            "positive_count": 218
+          },
+          {
+            "bin": 2,
+            "count": 5342,
+            "probability_sum": 1385.2446798682213,
+            "positive_count": 167
+          },
+          {
+            "bin": 3,
+            "count": 2938,
+            "probability_sum": 1033.512922167778,
+            "positive_count": 398
+          },
+          {
+            "bin": 4,
+            "count": 3178,
+            "probability_sum": 1467.2716569304466,
+            "positive_count": 516
+          },
+          {
+            "bin": 5,
+            "count": 2597,
+            "probability_sum": 1458.022134900093,
+            "positive_count": 107
+          },
+          {
+            "bin": 6,
+            "count": 2029,
+            "probability_sum": 1294.8246273994446,
+            "positive_count": 399
+          },
+          {
+            "bin": 7,
+            "count": 2005,
+            "probability_sum": 1498.8447796702385,
+            "positive_count": 592
+          },
+          {
+            "bin": 8,
+            "count": 43,
+            "probability_sum": 34.91735851764679,
+            "positive_count": 19
+          },
+          {
+            "bin": 9,
+            "count": 0,
+            "probability_sum": 0.0,
+            "positive_count": 0
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.11991579063664609,
+        "average_precision": 0.6349863116604604,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.2494034046160348,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 80740,
+            "probability_sum": 748.3810599647986,
+            "positive_count": 2490
+          },
+          {
+            "bin": 1,
+            "count": 17073,
+            "probability_sum": 2472.1771371364594,
+            "positive_count": 1895
+          },
+          {
+            "bin": 2,
+            "count": 6499,
+            "probability_sum": 1657.6683807075024,
+            "positive_count": 1962
+          },
+          {
+            "bin": 3,
+            "count": 9592,
+            "probability_sum": 3429.497657418251,
+            "positive_count": 2913
+          },
+          {
+            "bin": 4,
+            "count": 11966,
+            "probability_sum": 5336.797012358904,
+            "positive_count": 2476
+          },
+          {
+            "bin": 5,
+            "count": 6110,
+            "probability_sum": 3377.4255154132843,
+            "positive_count": 1207
+          },
+          {
+            "bin": 6,
+            "count": 11321,
+            "probability_sum": 7366.84964877367,
+            "positive_count": 3368
+          },
+          {
+            "bin": 7,
+            "count": 6397,
+            "probability_sum": 4707.1998826265335,
+            "positive_count": 3718
+          },
+          {
+            "bin": 8,
+            "count": 2974,
+            "probability_sum": 2577.703116953373,
+            "positive_count": 2475
+          },
+          {
+            "bin": 9,
+            "count": 8808,
+            "probability_sum": 8599.962366044521,
+            "positive_count": 7097
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.04769756373000359,
+        "average_precision": 0.12230530787468225,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.08069520234010594,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 135445,
+            "probability_sum": 487.3390469834244,
+            "positive_count": 694
+          },
+          {
+            "bin": 1,
+            "count": 3268,
+            "probability_sum": 515.397933319211,
+            "positive_count": 244
+          },
+          {
+            "bin": 2,
+            "count": 5437,
+            "probability_sum": 1409.1308477818966,
+            "positive_count": 161
+          },
+          {
+            "bin": 3,
+            "count": 1890,
+            "probability_sum": 654.8411610126495,
+            "positive_count": 176
+          },
+          {
+            "bin": 4,
+            "count": 3304,
+            "probability_sum": 1542.3904533088207,
+            "positive_count": 385
+          },
+          {
+            "bin": 5,
+            "count": 4158,
+            "probability_sum": 2283.0747218728065,
+            "positive_count": 50
+          },
+          {
+            "bin": 6,
+            "count": 1632,
+            "probability_sum": 1064.3471598625183,
+            "positive_count": 325
+          },
+          {
+            "bin": 7,
+            "count": 3539,
+            "probability_sum": 2670.1896374821663,
+            "positive_count": 788
+          },
+          {
+            "bin": 8,
+            "count": 2659,
+            "probability_sum": 2270.090702176094,
+            "positive_count": 277
+          },
+          {
+            "bin": 9,
+            "count": 148,
+            "probability_sum": 133.859610080719,
+            "positive_count": 37
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "SA",
+    "seed": 303,
+    "macro4": 0.3758608063069664,
+    "macro3": 0.5011477417426219,
+    "accuracy": 0.7390388902650483,
+    "C2_precision": 0.19333441190745834,
+    "C2_recall": 0.3809372011475932,
+    "C2_f1": 0.2564928096157974,
+    "C2_TP": 1195,
+    "C2_FP": 4986,
+    "C3_predictions": 5062,
+    "confusion_matrix": [
+      [
+        106202,
+        22080,
+        1543,
+        2054
+      ],
+      [
+        8342,
+        11943,
+        3443,
+        2736
+      ],
+      [
+        264,
+        1406,
+        1195,
+        272
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.027569257199263758,
+        "average_precision": 0.1987528395323597,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.05215523437081532,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 139228,
+            "probability_sum": 455.6208938953346,
+            "positive_count": 576
+          },
+          {
+            "bin": 1,
+            "count": 5880,
+            "probability_sum": 882.6903001591563,
+            "positive_count": 665
+          },
+          {
+            "bin": 2,
+            "count": 2483,
+            "probability_sum": 653.7953239381313,
+            "positive_count": 275
+          },
+          {
+            "bin": 3,
+            "count": 8191,
+            "probability_sum": 2824.6251484155655,
+            "positive_count": 351
+          },
+          {
+            "bin": 4,
+            "count": 1629,
+            "probability_sum": 717.4799354076385,
+            "positive_count": 94
+          },
+          {
+            "bin": 5,
+            "count": 783,
+            "probability_sum": 428.39187067747116,
+            "positive_count": 149
+          },
+          {
+            "bin": 6,
+            "count": 825,
+            "probability_sum": 539.5982751846313,
+            "positive_count": 292
+          },
+          {
+            "bin": 7,
+            "count": 1685,
+            "probability_sum": 1278.1655695438385,
+            "positive_count": 462
+          },
+          {
+            "bin": 8,
+            "count": 765,
+            "probability_sum": 631.6130284070969,
+            "positive_count": 268
+          },
+          {
+            "bin": 9,
+            "count": 11,
+            "probability_sum": 10.046900570392609,
+            "positive_count": 5
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.13454038571756044,
+        "average_precision": 0.6572954818782103,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.29515918728887547,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 75827,
+            "probability_sum": 312.3640925759755,
+            "positive_count": 1339
+          },
+          {
+            "bin": 1,
+            "count": 12328,
+            "probability_sum": 2046.2913821786642,
+            "positive_count": 2424
+          },
+          {
+            "bin": 2,
+            "count": 7375,
+            "probability_sum": 1880.183275744319,
+            "positive_count": 819
+          },
+          {
+            "bin": 3,
+            "count": 7642,
+            "probability_sum": 2644.222150951624,
+            "positive_count": 1517
+          },
+          {
+            "bin": 4,
+            "count": 8990,
+            "probability_sum": 4061.803836196661,
+            "positive_count": 1790
+          },
+          {
+            "bin": 5,
+            "count": 11038,
+            "probability_sum": 6091.138654470444,
+            "positive_count": 1945
+          },
+          {
+            "bin": 6,
+            "count": 9094,
+            "probability_sum": 5892.279937744141,
+            "positive_count": 2447
+          },
+          {
+            "bin": 7,
+            "count": 12076,
+            "probability_sum": 8998.700127840042,
+            "positive_count": 4049
+          },
+          {
+            "bin": 8,
+            "count": 5628,
+            "probability_sum": 4723.916548728943,
+            "positive_count": 4021
+          },
+          {
+            "bin": 9,
+            "count": 11482,
+            "probability_sum": 11011.405556976795,
+            "positive_count": 9250
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.04649698911913448,
+        "average_precision": 0.12752761676150062,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.07450167170982123,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 136155,
+            "probability_sum": 387.32177988821365,
+            "positive_count": 574
+          },
+          {
+            "bin": 1,
+            "count": 5901,
+            "probability_sum": 887.4793405756354,
+            "positive_count": 646
+          },
+          {
+            "bin": 2,
+            "count": 2129,
+            "probability_sum": 554.7900476157665,
+            "positive_count": 243
+          },
+          {
+            "bin": 3,
+            "count": 6365,
+            "probability_sum": 2208.3061132729053,
+            "positive_count": 143
+          },
+          {
+            "bin": 4,
+            "count": 1839,
+            "probability_sum": 802.6316917538643,
+            "positive_count": 64
+          },
+          {
+            "bin": 5,
+            "count": 445,
+            "probability_sum": 242.89200699329376,
+            "positive_count": 48
+          },
+          {
+            "bin": 6,
+            "count": 804,
+            "probability_sum": 532.932302236557,
+            "positive_count": 217
+          },
+          {
+            "bin": 7,
+            "count": 3334,
+            "probability_sum": 2536.3565019369125,
+            "positive_count": 540
+          },
+          {
+            "bin": 8,
+            "count": 3549,
+            "probability_sum": 2997.74297696352,
+            "positive_count": 448
+          },
+          {
+            "bin": 9,
+            "count": 959,
+            "probability_sum": 880.0771864652634,
+            "positive_count": 214
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "SA",
+    "seed": 404,
+    "macro4": 0.357277412835701,
+    "macro3": 0.4763698837809347,
+    "accuracy": 0.7350693584344811,
+    "C2_precision": 0.1322654901208517,
+    "C2_recall": 0.43959196684730634,
+    "C2_f1": 0.20334734203347343,
+    "C2_TP": 1379,
+    "C2_FP": 9047,
+    "C3_predictions": 2333,
+    "confusion_matrix": [
+      [
+        106471,
+        20422,
+        4121,
+        865
+      ],
+      [
+        9355,
+        10849,
+        4926,
+        1334
+      ],
+      [
+        208,
+        1416,
+        1379,
+        134
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.03722254920703539,
+        "average_precision": 0.1226301567884656,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.06005072991521115,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 139472,
+            "probability_sum": 399.2926866864152,
+            "positive_count": 666
+          },
+          {
+            "bin": 1,
+            "count": 5546,
+            "probability_sum": 785.0126724243164,
+            "positive_count": 359
+          },
+          {
+            "bin": 2,
+            "count": 3539,
+            "probability_sum": 844.485798701644,
+            "positive_count": 331
+          },
+          {
+            "bin": 3,
+            "count": 2254,
+            "probability_sum": 792.9473789036274,
+            "positive_count": 305
+          },
+          {
+            "bin": 4,
+            "count": 3676,
+            "probability_sum": 1652.964593887329,
+            "positive_count": 344
+          },
+          {
+            "bin": 5,
+            "count": 1092,
+            "probability_sum": 592.8252463340759,
+            "positive_count": 135
+          },
+          {
+            "bin": 6,
+            "count": 1135,
+            "probability_sum": 741.540570139885,
+            "positive_count": 215
+          },
+          {
+            "bin": 7,
+            "count": 1982,
+            "probability_sum": 1490.2893978953362,
+            "positive_count": 367
+          },
+          {
+            "bin": 8,
+            "count": 2341,
+            "probability_sum": 1992.8605507016182,
+            "positive_count": 352
+          },
+          {
+            "bin": 9,
+            "count": 443,
+            "probability_sum": 404.77297103405,
+            "positive_count": 63
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.13575753511611546,
+        "average_precision": 0.6532567331199131,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.2883662634691037,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 76261,
+            "probability_sum": 188.562881017584,
+            "positive_count": 1557
+          },
+          {
+            "bin": 1,
+            "count": 9793,
+            "probability_sum": 1670.001465305686,
+            "positive_count": 1803
+          },
+          {
+            "bin": 2,
+            "count": 16900,
+            "probability_sum": 4116.636025667191,
+            "positive_count": 2974
+          },
+          {
+            "bin": 3,
+            "count": 6964,
+            "probability_sum": 2423.345561951399,
+            "positive_count": 1511
+          },
+          {
+            "bin": 4,
+            "count": 4444,
+            "probability_sum": 1994.68622225523,
+            "positive_count": 1156
+          },
+          {
+            "bin": 5,
+            "count": 7642,
+            "probability_sum": 4237.243192136288,
+            "positive_count": 1096
+          },
+          {
+            "bin": 6,
+            "count": 8797,
+            "probability_sum": 5692.701651096344,
+            "positive_count": 1717
+          },
+          {
+            "bin": 7,
+            "count": 12076,
+            "probability_sum": 9081.692552864552,
+            "positive_count": 4103
+          },
+          {
+            "bin": 8,
+            "count": 7335,
+            "probability_sum": 6264.371751308441,
+            "positive_count": 4353
+          },
+          {
+            "bin": 9,
+            "count": 11268,
+            "probability_sum": 10896.14292138815,
+            "positive_count": 9331
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.053077568347862564,
+        "average_precision": 0.10054507488661374,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.07760503602187876,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 136553,
+            "probability_sum": 302.93208914513826,
+            "positive_count": 648
+          },
+          {
+            "bin": 1,
+            "count": 5442,
+            "probability_sum": 773.7316946908832,
+            "positive_count": 333
+          },
+          {
+            "bin": 2,
+            "count": 4079,
+            "probability_sum": 986.434725522995,
+            "positive_count": 315
+          },
+          {
+            "bin": 3,
+            "count": 2594,
+            "probability_sum": 901.9224203824997,
+            "positive_count": 271
+          },
+          {
+            "bin": 4,
+            "count": 2589,
+            "probability_sum": 1159.745483905077,
+            "positive_count": 162
+          },
+          {
+            "bin": 5,
+            "count": 699,
+            "probability_sum": 381.96446454524994,
+            "positive_count": 84
+          },
+          {
+            "bin": 6,
+            "count": 999,
+            "probability_sum": 653.9608659744263,
+            "positive_count": 183
+          },
+          {
+            "bin": 7,
+            "count": 1874,
+            "probability_sum": 1411.2938212156296,
+            "positive_count": 376
+          },
+          {
+            "bin": 8,
+            "count": 3631,
+            "probability_sum": 3116.886731684208,
+            "positive_count": 534
+          },
+          {
+            "bin": 9,
+            "count": 3020,
+            "probability_sum": 2842.7889197468758,
+            "positive_count": 231
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "ST",
+    "seed": 42,
+    "macro4": 0.3541579519994958,
+    "macro3": 0.4722106026659944,
+    "accuracy": 0.7610849640822392,
+    "C2_precision": 0.13524341386427097,
+    "C2_recall": 0.3551163532036978,
+    "C2_f1": 0.19588535255846667,
+    "C2_TP": 1114,
+    "C2_FP": 7123,
+    "C3_predictions": 2084,
+    "confusion_matrix": [
+      [
+        112798,
+        15615,
+        2830,
+        636
+      ],
+      [
+        11927,
+        8988,
+        4293,
+        1256
+      ],
+      [
+        573,
+        1258,
+        1114,
+        192
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.04137999380292163,
+        "average_precision": 0.12289376562516871,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.04861162410840576,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 149065,
+            "probability_sum": 378.36770408396166,
+            "positive_count": 1460
+          },
+          {
+            "bin": 1,
+            "count": 2140,
+            "probability_sum": 300.9500930532813,
+            "positive_count": 140
+          },
+          {
+            "bin": 2,
+            "count": 924,
+            "probability_sum": 228.2848371565342,
+            "positive_count": 126
+          },
+          {
+            "bin": 3,
+            "count": 675,
+            "probability_sum": 235.15746104717255,
+            "positive_count": 154
+          },
+          {
+            "bin": 4,
+            "count": 753,
+            "probability_sum": 339.6648187637329,
+            "positive_count": 165
+          },
+          {
+            "bin": 5,
+            "count": 936,
+            "probability_sum": 517.2453261017799,
+            "positive_count": 216
+          },
+          {
+            "bin": 6,
+            "count": 1138,
+            "probability_sum": 742.5968151688576,
+            "positive_count": 206
+          },
+          {
+            "bin": 7,
+            "count": 1377,
+            "probability_sum": 1037.156206190586,
+            "positive_count": 207
+          },
+          {
+            "bin": 8,
+            "count": 1951,
+            "probability_sum": 1663.7258174419403,
+            "positive_count": 144
+          },
+          {
+            "bin": 9,
+            "count": 2521,
+            "probability_sum": 2406.655982017517,
+            "positive_count": 319
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.1352427819583786,
+        "average_precision": 0.577790693189412,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.23797070364821452,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 93378,
+            "probability_sum": 672.6374454185316,
+            "positive_count": 4169
+          },
+          {
+            "bin": 1,
+            "count": 8775,
+            "probability_sum": 1324.140735194087,
+            "positive_count": 2010
+          },
+          {
+            "bin": 2,
+            "count": 8971,
+            "probability_sum": 2233.3070612847805,
+            "positive_count": 2535
+          },
+          {
+            "bin": 3,
+            "count": 7369,
+            "probability_sum": 2565.9404696524143,
+            "positive_count": 1972
+          },
+          {
+            "bin": 4,
+            "count": 6406,
+            "probability_sum": 2879.4677304923534,
+            "positive_count": 1602
+          },
+          {
+            "bin": 5,
+            "count": 6866,
+            "probability_sum": 3779.8082293868065,
+            "positive_count": 1720
+          },
+          {
+            "bin": 6,
+            "count": 6094,
+            "probability_sum": 3952.7643735408783,
+            "positive_count": 2073
+          },
+          {
+            "bin": 7,
+            "count": 5529,
+            "probability_sum": 4142.983214557171,
+            "positive_count": 2218
+          },
+          {
+            "bin": 8,
+            "count": 5632,
+            "probability_sum": 4800.287387192249,
+            "positive_count": 2321
+          },
+          {
+            "bin": 9,
+            "count": 12460,
+            "probability_sum": 12076.172578394413,
+            "positive_count": 8981
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.05006766179150083,
+        "average_precision": 0.12192915903558957,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.06067912608777661,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 147033,
+            "probability_sum": 390.479077855382,
+            "positive_count": 1338
+          },
+          {
+            "bin": 1,
+            "count": 2104,
+            "probability_sum": 295.1780323162675,
+            "positive_count": 121
+          },
+          {
+            "bin": 2,
+            "count": 849,
+            "probability_sum": 208.46941517293453,
+            "positive_count": 104
+          },
+          {
+            "bin": 3,
+            "count": 641,
+            "probability_sum": 224.5391851067543,
+            "positive_count": 123
+          },
+          {
+            "bin": 4,
+            "count": 733,
+            "probability_sum": 330.5050055384636,
+            "positive_count": 145
+          },
+          {
+            "bin": 5,
+            "count": 906,
+            "probability_sum": 500.5302260518074,
+            "positive_count": 182
+          },
+          {
+            "bin": 6,
+            "count": 1140,
+            "probability_sum": 745.8565914034843,
+            "positive_count": 173
+          },
+          {
+            "bin": 7,
+            "count": 1720,
+            "probability_sum": 1296.5230230689049,
+            "positive_count": 237
+          },
+          {
+            "bin": 8,
+            "count": 2669,
+            "probability_sum": 2276.0836336016655,
+            "positive_count": 194
+          },
+          {
+            "bin": 9,
+            "count": 3685,
+            "probability_sum": 3530.3010905385017,
+            "positive_count": 520
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "ST",
+    "seed": 101,
+    "macro4": 0.39126424868296344,
+    "macro3": 0.521685664910618,
+    "accuracy": 0.8105771612583602,
+    "C2_precision": 0.22599218589348138,
+    "C2_recall": 0.35033471469556904,
+    "C2_f1": 0.27475,
+    "C2_TP": 1099,
+    "C2_FP": 3764,
+    "C3_predictions": 3353,
+    "confusion_matrix": [
+      [
+        121281,
+        8374,
+        959,
+        1265
+      ],
+      [
+        13339,
+        8512,
+        2805,
+        1808
+      ],
+      [
+        538,
+        1220,
+        1099,
+        280
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.023460303290176038,
+        "average_precision": 0.19662416088871185,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.046237639861551966,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 140191,
+            "probability_sum": 930.5791970044513,
+            "positive_count": 659
+          },
+          {
+            "bin": 1,
+            "count": 7909,
+            "probability_sum": 1202.9292659759521,
+            "positive_count": 752
+          },
+          {
+            "bin": 2,
+            "count": 4521,
+            "probability_sum": 1115.7016724199057,
+            "positive_count": 302
+          },
+          {
+            "bin": 3,
+            "count": 3548,
+            "probability_sum": 1232.276790201664,
+            "positive_count": 201
+          },
+          {
+            "bin": 4,
+            "count": 1942,
+            "probability_sum": 865.7153212726116,
+            "positive_count": 243
+          },
+          {
+            "bin": 5,
+            "count": 1546,
+            "probability_sum": 847.5828382372856,
+            "positive_count": 348
+          },
+          {
+            "bin": 6,
+            "count": 1039,
+            "probability_sum": 671.2096076607704,
+            "positive_count": 340
+          },
+          {
+            "bin": 7,
+            "count": 603,
+            "probability_sum": 449.6811400651932,
+            "positive_count": 222
+          },
+          {
+            "bin": 8,
+            "count": 179,
+            "probability_sum": 148.96200400590897,
+            "positive_count": 69
+          },
+          {
+            "bin": 9,
+            "count": 2,
+            "probability_sum": 1.8162479996681213,
+            "positive_count": 1
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.11041166989962739,
+        "average_precision": 0.6310006277531002,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.22265762057098443,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 84994,
+            "probability_sum": 1262.5175109584743,
+            "positive_count": 3242
+          },
+          {
+            "bin": 1,
+            "count": 16523,
+            "probability_sum": 2332.763791978359,
+            "positive_count": 2397
+          },
+          {
+            "bin": 2,
+            "count": 11785,
+            "probability_sum": 2932.1067611575127,
+            "positive_count": 3039
+          },
+          {
+            "bin": 3,
+            "count": 10250,
+            "probability_sum": 3537.4242755770683,
+            "positive_count": 2425
+          },
+          {
+            "bin": 4,
+            "count": 7585,
+            "probability_sum": 3419.4564900398254,
+            "positive_count": 1460
+          },
+          {
+            "bin": 5,
+            "count": 8443,
+            "probability_sum": 4641.428153574467,
+            "positive_count": 2412
+          },
+          {
+            "bin": 6,
+            "count": 5809,
+            "probability_sum": 3777.5573732852936,
+            "positive_count": 2254
+          },
+          {
+            "bin": 7,
+            "count": 4846,
+            "probability_sum": 3601.16401129961,
+            "positive_count": 3166
+          },
+          {
+            "bin": 8,
+            "count": 3436,
+            "probability_sum": 2915.1275559663773,
+            "positive_count": 2519
+          },
+          {
+            "bin": 9,
+            "count": 7809,
+            "probability_sum": 7535.206645965576,
+            "positive_count": 6687
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.03286807171605732,
+        "average_precision": 0.15469769583031973,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.06456007611721283,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 136211,
+            "probability_sum": 908.1815190368802,
+            "positive_count": 623
+          },
+          {
+            "bin": 1,
+            "count": 6429,
+            "probability_sum": 1002.5644351392984,
+            "positive_count": 584
+          },
+          {
+            "bin": 2,
+            "count": 4641,
+            "probability_sum": 1147.8967432379723,
+            "positive_count": 110
+          },
+          {
+            "bin": 3,
+            "count": 4192,
+            "probability_sum": 1460.8428515195847,
+            "positive_count": 149
+          },
+          {
+            "bin": 4,
+            "count": 2883,
+            "probability_sum": 1291.2576307058334,
+            "positive_count": 282
+          },
+          {
+            "bin": 5,
+            "count": 2820,
+            "probability_sum": 1548.0670912265778,
+            "positive_count": 441
+          },
+          {
+            "bin": 6,
+            "count": 2222,
+            "probability_sum": 1438.743817269802,
+            "positive_count": 441
+          },
+          {
+            "bin": 7,
+            "count": 1405,
+            "probability_sum": 1046.6021151542664,
+            "positive_count": 346
+          },
+          {
+            "bin": 8,
+            "count": 541,
+            "probability_sum": 453.6391453742981,
+            "positive_count": 141
+          },
+          {
+            "bin": 9,
+            "count": 136,
+            "probability_sum": 127.36574274301529,
+            "positive_count": 20
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "ST",
+    "seed": 202,
+    "macro4": 0.35579360658714054,
+    "macro3": 0.4743914754495207,
+    "accuracy": 0.7511394599950458,
+    "C2_precision": 0.14622190339550453,
+    "C2_recall": 0.389862926362767,
+    "C2_f1": 0.21267715850795582,
+    "C2_TP": 1223,
+    "C2_FP": 7141,
+    "C3_predictions": 2674,
+    "confusion_matrix": [
+      [
+        110871,
+        17482,
+        2644,
+        882
+      ],
+      [
+        11253,
+        9200,
+        4497,
+        1514
+      ],
+      [
+        589,
+        1047,
+        1223,
+        278
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.03975352130283123,
+        "average_precision": 0.1253438085171555,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.04989622202468112,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 148247,
+            "probability_sum": 470.85183776607585,
+            "positive_count": 1367
+          },
+          {
+            "bin": 1,
+            "count": 2363,
+            "probability_sum": 331.44567815214396,
+            "positive_count": 133
+          },
+          {
+            "bin": 2,
+            "count": 1102,
+            "probability_sum": 272.9325168579817,
+            "positive_count": 148
+          },
+          {
+            "bin": 3,
+            "count": 1036,
+            "probability_sum": 363.7527338564396,
+            "positive_count": 155
+          },
+          {
+            "bin": 4,
+            "count": 1010,
+            "probability_sum": 452.5170309841633,
+            "positive_count": 171
+          },
+          {
+            "bin": 5,
+            "count": 928,
+            "probability_sum": 511.11073863506317,
+            "positive_count": 162
+          },
+          {
+            "bin": 6,
+            "count": 991,
+            "probability_sum": 648.0370154380798,
+            "positive_count": 187
+          },
+          {
+            "bin": 7,
+            "count": 1514,
+            "probability_sum": 1141.124909877777,
+            "positive_count": 236
+          },
+          {
+            "bin": 8,
+            "count": 2219,
+            "probability_sum": 1887.2275615930557,
+            "positive_count": 282
+          },
+          {
+            "bin": 9,
+            "count": 2070,
+            "probability_sum": 1978.2419093847275,
+            "positive_count": 296
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.14115498735485846,
+        "average_precision": 0.580059102344462,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.25356344733505,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 90918,
+            "probability_sum": 709.2555495792977,
+            "positive_count": 3927
+          },
+          {
+            "bin": 1,
+            "count": 8300,
+            "probability_sum": 1227.6766000911593,
+            "positive_count": 1901
+          },
+          {
+            "bin": 2,
+            "count": 8201,
+            "probability_sum": 2054.225460782647,
+            "positive_count": 2025
+          },
+          {
+            "bin": 3,
+            "count": 8110,
+            "probability_sum": 2827.9278194010258,
+            "positive_count": 2056
+          },
+          {
+            "bin": 4,
+            "count": 6681,
+            "probability_sum": 2994.8991010785103,
+            "positive_count": 1701
+          },
+          {
+            "bin": 5,
+            "count": 6448,
+            "probability_sum": 3548.2883611917496,
+            "positive_count": 1827
+          },
+          {
+            "bin": 6,
+            "count": 6863,
+            "probability_sum": 4455.008210003376,
+            "positive_count": 2168
+          },
+          {
+            "bin": 7,
+            "count": 5487,
+            "probability_sum": 4098.01503777504,
+            "positive_count": 1415
+          },
+          {
+            "bin": 8,
+            "count": 6761,
+            "probability_sum": 5789.755647659302,
+            "positive_count": 2856
+          },
+          {
+            "bin": 9,
+            "count": 13711,
+            "probability_sum": 13240.373688101768,
+            "positive_count": 9725
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.05239355863036092,
+        "average_precision": 0.12043013553161176,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.06574784854675615,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 146226,
+            "probability_sum": 472.1930715187476,
+            "positive_count": 1244
+          },
+          {
+            "bin": 1,
+            "count": 2134,
+            "probability_sum": 296.9121209010482,
+            "positive_count": 80
+          },
+          {
+            "bin": 2,
+            "count": 835,
+            "probability_sum": 204.91525411605835,
+            "positive_count": 90
+          },
+          {
+            "bin": 3,
+            "count": 632,
+            "probability_sum": 221.68816712498665,
+            "positive_count": 84
+          },
+          {
+            "bin": 4,
+            "count": 617,
+            "probability_sum": 278.1841341853142,
+            "positive_count": 124
+          },
+          {
+            "bin": 5,
+            "count": 834,
+            "probability_sum": 461.8556734919548,
+            "positive_count": 159
+          },
+          {
+            "bin": 6,
+            "count": 1210,
+            "probability_sum": 792.7312772870064,
+            "positive_count": 214
+          },
+          {
+            "bin": 7,
+            "count": 1966,
+            "probability_sum": 1480.2566833496094,
+            "positive_count": 264
+          },
+          {
+            "bin": 8,
+            "count": 3035,
+            "probability_sum": 2589.335528433323,
+            "positive_count": 325
+          },
+          {
+            "bin": 9,
+            "count": 3991,
+            "probability_sum": 3818.8906729221344,
+            "positive_count": 553
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "ST",
+    "seed": 303,
+    "macro4": 0.36023263675740713,
+    "macro3": 0.4803101823432095,
+    "accuracy": 0.756935843448105,
+    "C2_precision": 0.1475474683544304,
+    "C2_recall": 0.3567102327064074,
+    "C2_f1": 0.2087491838447906,
+    "C2_TP": 1119,
+    "C2_FP": 6465,
+    "C3_predictions": 2180,
+    "confusion_matrix": [
+      [
+        111179,
+        17637,
+        2417,
+        646
+      ],
+      [
+        11173,
+        9932,
+        4048,
+        1311
+      ],
+      [
+        580,
+        1215,
+        1119,
+        223
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.03722276779206184,
+        "average_precision": 0.122990530064098,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.0436365053070911,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 150378,
+            "probability_sum": 375.6716503403821,
+            "positive_count": 1449
+          },
+          {
+            "bin": 1,
+            "count": 1615,
+            "probability_sum": 223.4248940050602,
+            "positive_count": 160
+          },
+          {
+            "bin": 2,
+            "count": 742,
+            "probability_sum": 184.58268131315708,
+            "positive_count": 115
+          },
+          {
+            "bin": 3,
+            "count": 666,
+            "probability_sum": 233.29637244343758,
+            "positive_count": 158
+          },
+          {
+            "bin": 4,
+            "count": 826,
+            "probability_sum": 373.57193073630333,
+            "positive_count": 182
+          },
+          {
+            "bin": 5,
+            "count": 970,
+            "probability_sum": 535.4887687563896,
+            "positive_count": 228
+          },
+          {
+            "bin": 6,
+            "count": 1338,
+            "probability_sum": 872.1644928455353,
+            "positive_count": 229
+          },
+          {
+            "bin": 7,
+            "count": 1618,
+            "probability_sum": 1214.419630587101,
+            "positive_count": 239
+          },
+          {
+            "bin": 8,
+            "count": 1429,
+            "probability_sum": 1214.5229665637016,
+            "positive_count": 104
+          },
+          {
+            "bin": 9,
+            "count": 1898,
+            "probability_sum": 1819.2794893980026,
+            "positive_count": 273
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.13787078352157436,
+        "average_precision": 0.589424578392327,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.25319312381526105,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 90018,
+            "probability_sum": 656.0050555185303,
+            "positive_count": 3593
+          },
+          {
+            "bin": 1,
+            "count": 8979,
+            "probability_sum": 1338.6204751878977,
+            "positive_count": 1504
+          },
+          {
+            "bin": 2,
+            "count": 9265,
+            "probability_sum": 2313.219045981765,
+            "positive_count": 2352
+          },
+          {
+            "bin": 3,
+            "count": 7773,
+            "probability_sum": 2706.4833323061466,
+            "positive_count": 2059
+          },
+          {
+            "bin": 4,
+            "count": 6324,
+            "probability_sum": 2833.6677197515965,
+            "positive_count": 1921
+          },
+          {
+            "bin": 5,
+            "count": 5718,
+            "probability_sum": 3142.606427490711,
+            "positive_count": 1886
+          },
+          {
+            "bin": 6,
+            "count": 5568,
+            "probability_sum": 3626.0504725575447,
+            "positive_count": 1603
+          },
+          {
+            "bin": 7,
+            "count": 7958,
+            "probability_sum": 5980.905870556831,
+            "positive_count": 2474
+          },
+          {
+            "bin": 8,
+            "count": 7778,
+            "probability_sum": 6639.772592484951,
+            "positive_count": 3112
+          },
+          {
+            "bin": 9,
+            "count": 12099,
+            "probability_sum": 11648.294641852379,
+            "positive_count": 9097
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.045989053033634104,
+        "average_precision": 0.12270631217467065,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.05652715108194236,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 148065,
+            "probability_sum": 403.929448611983,
+            "positive_count": 1319
+          },
+          {
+            "bin": 1,
+            "count": 1681,
+            "probability_sum": 232.85241412371397,
+            "positive_count": 115
+          },
+          {
+            "bin": 2,
+            "count": 671,
+            "probability_sum": 165.99667811393738,
+            "positive_count": 88
+          },
+          {
+            "bin": 3,
+            "count": 610,
+            "probability_sum": 213.82067248225212,
+            "positive_count": 126
+          },
+          {
+            "bin": 4,
+            "count": 825,
+            "probability_sum": 373.61121183633804,
+            "positive_count": 149
+          },
+          {
+            "bin": 5,
+            "count": 1037,
+            "probability_sum": 573.1967362761497,
+            "positive_count": 211
+          },
+          {
+            "bin": 6,
+            "count": 1521,
+            "probability_sum": 993.5970667600632,
+            "positive_count": 229
+          },
+          {
+            "bin": 7,
+            "count": 1975,
+            "probability_sum": 1483.9266853928566,
+            "positive_count": 263
+          },
+          {
+            "bin": 8,
+            "count": 1920,
+            "probability_sum": 1633.8075459003448,
+            "positive_count": 140
+          },
+          {
+            "bin": 9,
+            "count": 3175,
+            "probability_sum": 3053.2658972144127,
+            "positive_count": 497
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  },
+  {
+    "model": "ST",
+    "seed": 404,
+    "macro4": 0.3583807586076731,
+    "macro3": 0.47784101147689745,
+    "accuracy": 0.7605338122368095,
+    "C2_precision": 0.14705185886810324,
+    "C2_recall": 0.1979598342365317,
+    "C2_f1": 0.16875,
+    "C2_TP": 621,
+    "C2_FP": 3602,
+    "C3_predictions": 2840,
+    "confusion_matrix": [
+      [
+        110705,
+        18454,
+        1589,
+        1131
+      ],
+      [
+        11593,
+        11485,
+        2013,
+        1373
+      ],
+      [
+        479,
+        1701,
+        621,
+        336
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "support": [
+      131879,
+      26464,
+      3137,
+      0
+    ],
+    "probability": {
+      "C2": {
+        "brier": 0.023911410852448037,
+        "average_precision": 0.13644676780914172,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.031450513134401586,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 148797,
+            "probability_sum": 559.2911604420834,
+            "positive_count": 1451
+          },
+          {
+            "bin": 1,
+            "count": 4125,
+            "probability_sum": 567.4310555458069,
+            "positive_count": 266
+          },
+          {
+            "bin": 2,
+            "count": 1847,
+            "probability_sum": 461.7416158467531,
+            "positive_count": 276
+          },
+          {
+            "bin": 3,
+            "count": 1870,
+            "probability_sum": 655.1495306491852,
+            "positive_count": 340
+          },
+          {
+            "bin": 4,
+            "count": 1715,
+            "probability_sum": 769.1429070234299,
+            "positive_count": 240
+          },
+          {
+            "bin": 5,
+            "count": 1283,
+            "probability_sum": 700.5060542821884,
+            "positive_count": 219
+          },
+          {
+            "bin": 6,
+            "count": 759,
+            "probability_sum": 488.20955193042755,
+            "positive_count": 134
+          },
+          {
+            "bin": 7,
+            "count": 519,
+            "probability_sum": 390.7577781677246,
+            "positive_count": 74
+          },
+          {
+            "bin": 8,
+            "count": 443,
+            "probability_sum": 373.4337095618248,
+            "positive_count": 100
+          },
+          {
+            "bin": 9,
+            "count": 122,
+            "probability_sum": 112.9654974937439,
+            "positive_count": 37
+          }
+        ]
+      },
+      "M_ge_5": {
+        "brier": 0.1313126323542438,
+        "average_precision": 0.613540985543975,
+        "prevalence": 0.18331062670299728,
+        "mean_probability": 0.26419124312949105,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 81324,
+            "probability_sum": 574.0336504432671,
+            "positive_count": 1949
+          },
+          {
+            "bin": 1,
+            "count": 10952,
+            "probability_sum": 1718.1681429222226,
+            "positive_count": 2074
+          },
+          {
+            "bin": 2,
+            "count": 13795,
+            "probability_sum": 3404.776134505868,
+            "positive_count": 2891
+          },
+          {
+            "bin": 3,
+            "count": 9070,
+            "probability_sum": 3152.98581212759,
+            "positive_count": 2625
+          },
+          {
+            "bin": 4,
+            "count": 6811,
+            "probability_sum": 3050.883601695299,
+            "positive_count": 2068
+          },
+          {
+            "bin": 5,
+            "count": 6246,
+            "probability_sum": 3443.6842728853226,
+            "positive_count": 1304
+          },
+          {
+            "bin": 6,
+            "count": 6736,
+            "probability_sum": 4377.979136228561,
+            "positive_count": 1144
+          },
+          {
+            "bin": 7,
+            "count": 8012,
+            "probability_sum": 6026.582137584686,
+            "positive_count": 2815
+          },
+          {
+            "bin": 8,
+            "count": 8332,
+            "probability_sum": 7026.025224745274,
+            "positive_count": 3698
+          },
+          {
+            "bin": 9,
+            "count": 10202,
+            "probability_sum": 9886.483827412128,
+            "positive_count": 9033
+          }
+        ]
+      },
+      "M_ge_6": {
+        "brier": 0.03196787210540552,
+        "average_precision": 0.12739814986271963,
+        "prevalence": 0.01942655437205846,
+        "mean_probability": 0.04561003890052586,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 146470,
+            "probability_sum": 569.6209611829938,
+            "positive_count": 1281
+          },
+          {
+            "bin": 1,
+            "count": 3429,
+            "probability_sum": 461.0604106411338,
+            "positive_count": 125
+          },
+          {
+            "bin": 2,
+            "count": 1387,
+            "probability_sum": 350.335642978549,
+            "positive_count": 220
+          },
+          {
+            "bin": 3,
+            "count": 1807,
+            "probability_sum": 637.9858149588108,
+            "positive_count": 312
+          },
+          {
+            "bin": 4,
+            "count": 2111,
+            "probability_sum": 950.5077938437462,
+            "positive_count": 249
+          },
+          {
+            "bin": 5,
+            "count": 1960,
+            "probability_sum": 1072.6519746780396,
+            "positive_count": 268
+          },
+          {
+            "bin": 6,
+            "count": 1530,
+            "probability_sum": 989.0004311203957,
+            "positive_count": 196
+          },
+          {
+            "bin": 7,
+            "count": 1182,
+            "probability_sum": 885.0341954827309,
+            "positive_count": 141
+          },
+          {
+            "bin": 8,
+            "count": 807,
+            "probability_sum": 681.1767317652702,
+            "positive_count": 166
+          },
+          {
+            "bin": 9,
+            "count": 797,
+            "probability_sum": 767.7351250052452,
+            "positive_count": 179
+          }
+        ]
+      }
+    },
+    "run_directory": "[LOCAL_PATH_REDACTED]"
+  }
+]

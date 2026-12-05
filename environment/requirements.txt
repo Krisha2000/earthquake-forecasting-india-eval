@@ -1,0 +1,5 @@
+# Candidate pins from recorded runtime; installation and CUDA compatibility not verified.
+numpy==2.5.3
+tensorflow==2.21.0
+keras==3.15.1
+# Other analysis, GIS, plotting and build dependencies have not been fully locked.
